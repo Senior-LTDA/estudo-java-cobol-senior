@@ -3,7 +3,7 @@
 ## Fase atual
 
 - **Fase:** 0 — Lógica de Programação e Sintaxe Básica de Java
-- **Assunto atual:** tópico restante do módulo 0.4 — introdução a lambdas
+- **Assunto atual:** tópico restante do módulo 0.4 — referências a métodos
 - **Metodologia:** exercícios práticos implementados diretamente em Java 25; pseudocódigo e fluxogramas são recursos opcionais.
 
 ## Conteúdos demonstrados
@@ -12,6 +12,7 @@
 - **0.2 — Tipos, variáveis, operadores e expressões:** previu e verificou divisão inteira (`7 / 2`), resto (`7 % 2`), divisão com `double` (`7.0 / 2`) e cast de `double` para `int`. Implementou cálculo de moedas de 25 centavos e centavos restantes, validando os totais 137, 24 e 25.
 - **0.3 — Controle de fluxo: condicionais e laços:** demonstrou contadores, acumuladores, limites de repetição e condições compostas em exercícios de soma, validação de saque e contagem/soma de números. Os programas foram revisados e executados; explicou corretamente a diferença entre contador e acumulador.
 - **0.4 — Métodos, escopo, sobrecarga e recursão:** implementou métodos com parâmetros e retorno, sobrecarga por listas de parâmetros diferentes e recursão com caso base. Os exercícios de soma recursiva e fatorial foram compilados e executados; explicou a propagação do acumulador e os casos base `0` e `1` do fatorial.
+- **Lambdas introdutórias:** implementou e executou `Predicate<Integer>` para validação/paridade e `Function<Integer, Integer>` para transformações; explicou parâmetros, corpo, tipos de entrada e saída.
 
 ## Dificuldades e revisões
 
@@ -22,7 +23,7 @@
 
 ## Próximo objetivo
 
-- Estudar lambdas introdutórias, interfaces funcionais (`Predicate`, `Function`, `Consumer`, `Supplier`) e referências a métodos, implementando exemplos diretamente em Java 25.
+- Estudar referências a métodos (`::`) e comparar com lambdas equivalentes, implementando exemplos diretamente em Java 25.
 
 ## Status
 
