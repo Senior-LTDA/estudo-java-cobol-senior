@@ -3,7 +3,7 @@
 ## Fase atual
 
 - **Fase:** 0 — Lógica de Programação e Sintaxe Básica de Java
-- **Assunto atual:** arrays — módulo 0.5
+- **Assunto atual:** listas (`List`/`ArrayList`) — módulo 0.5
 - **Metodologia:** exercícios práticos implementados diretamente em Java 25; pseudocódigo e fluxogramas são recursos opcionais. Antes de fazer perguntas de compreensão, explicar o conceito e dar exemplos suficientes; nunca cobrar uma explicação sobre conteúdo ainda não ensinado.
 - **Organização dos exercícios:** antes de cada exercício prático, indicar o caminho exato da pasta e do arquivo que o aluno deve criar para depois enviar/revisar; não criar nem editar arquivos de código do aluno.
 
@@ -17,6 +17,7 @@
 - **Varargs:** implementou soma de zero, um ou vários valores e busca do maior valor; revisou a necessidade de tratar a ausência de argumentos antes de acessar o primeiro elemento. A busca atual percorre os valores em O(n); o comportamento para chamada vazia foi discutido, sem exigir tratamento de exceções ainda não ensinado.
 - **Primeira verificação sem framework:** escreveu `assert` para testar os três casos em que cada posição é o maior argumento de `maiorDeTres`; os asserts passaram quando executados com `-ea`. O aprofundamento de testes fica para o ponto apropriado da formação.
 - **0.5 — Arrays (introdução):** implementou e executou um array de cinco valores `long`, percorreu-o com `for-each`, imprimiu cada elemento e acumulou a soma (1.855 centavos). Explicou corretamente tamanho, índices de 0 a 4 e o erro de acessar `array[array.length]`; ainda está consolidando a condição de limite no `for` indexado.
+- **0.5 — `String` e `StringBuilder` (introdução):** demonstrou que `String.concat` retorna texto novo sem modificar a string original e montou um resumo com depósito e saque no mesmo `StringBuilder`, convertendo-o para `String` antes da impressão.
 
 ## Dificuldades e revisões
 
@@ -27,7 +28,7 @@
 
 ## Próximo objetivo
 
-- Estudar arrays, strings e coleções básicas no módulo 0.5, um assunto por vez; depois consolidar as práticas restantes da Fase 0.4 conforme a sequência da trilha.
+- Estudar `List`/`ArrayList`, depois `Set` e `Map`, e os demais conteúdos de coleções no módulo 0.5, um assunto por vez; depois consolidar as práticas restantes da Fase 0.4 conforme a sequência da trilha.
 
 ## Status
 
