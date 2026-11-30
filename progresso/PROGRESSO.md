@@ -3,8 +3,9 @@
 ## Fase atual
 
 - **Fase:** 0 — Lógica de Programação e Sintaxe Básica de Java
-- **Assunto atual:** listas (`List`/`ArrayList`) — módulo 0.5
+- **Assunto atual:** componentes da forma clássica de um programa Java — revisão do módulo 0.1
 - **Metodologia:** exercícios práticos implementados diretamente em Java 25; pseudocódigo e fluxogramas são recursos opcionais. Antes de fazer perguntas de compreensão, explicar o conceito e dar exemplos suficientes; nunca cobrar uma explicação sobre conteúdo ainda não ensinado.
+- **Conferência da trilha:** no início de cada módulo, reler a seção correspondente em `materiais/Trilha_Java_25_Spring_Boot_4_2_0_Final_2026.md`, decompor os conteúdos e exercícios previstos em uma checklist de acompanhamento e só avançar após cobrir os itens da sequência. Não omitir conteúdos do documento.
 - **Organização dos exercícios:** antes de cada exercício prático, indicar o caminho exato da pasta e do arquivo que o aluno deve criar para depois enviar/revisar; não criar nem editar arquivos de código do aluno.
 
 ## Conteúdos demonstrados
@@ -16,8 +17,10 @@
 - **Lambdas introdutórias e referências a métodos:** implementou e executou `Predicate<Integer>`, `Function<Integer, Integer>`, `Consumer<Integer>` e `Supplier<Integer>`; comparou lambda com referência a método estático e explicou compatibilidade pela assinatura da interface funcional.
 - **Varargs:** implementou soma de zero, um ou vários valores e busca do maior valor; revisou a necessidade de tratar a ausência de argumentos antes de acessar o primeiro elemento. A busca atual percorre os valores em O(n); o comportamento para chamada vazia foi discutido, sem exigir tratamento de exceções ainda não ensinado.
 - **Primeira verificação sem framework:** escreveu `assert` para testar os três casos em que cada posição é o maior argumento de `maiorDeTres`; os asserts passaram quando executados com `-ea`. O aprofundamento de testes fica para o ponto apropriado da formação.
-- **0.5 — Arrays (introdução):** implementou e executou um array de cinco valores `long`, percorreu-o com `for-each`, imprimiu cada elemento e acumulou a soma (1.855 centavos). Explicou corretamente tamanho, índices de 0 a 4 e o erro de acessar `array[array.length]`; ainda está consolidando a condição de limite no `for` indexado.
-- **0.5 — `String` e `StringBuilder` (introdução):** demonstrou que `String.concat` retorna texto novo sem modificar a string original e montou um resumo com depósito e saque no mesmo `StringBuilder`, convertendo-o para `String` antes da impressão.
+- **0.5 — Arrays (fundamentos):** implementou e executou um array de cinco valores `long`, percorreu-o com `for-each`, imprimiu cada elemento e acumulou a soma (1.855 centavos). Explicou corretamente tamanho, índices de 0 a 4 e o erro de acessar `array[array.length]`.
+- **0.5 — `String` e `StringBuilder` (conteúdo apresentado antes da hora):** demonstrou que `String.concat` retorna texto novo sem modificar a string original e montou um resumo com depósito e saque no mesmo `StringBuilder`, convertendo-o para `String` antes da impressão. A sequência será retomada após completar arrays.
+- **0.5 — Listas (`List`/`ArrayList`):** conteúdo introdutório apresentado antes de completar arrays; ainda sem exercício ou demonstração do aluno. Será retomado na ordem oficial.
+- **Revisão 0.1 — modos de execução e fonte compacta:** criou e executou um arquivo compacto com `void main()`, `IO.readln` e `IO.println` usando `java Arquivo.java`; explicou que esse comando compila e executa em uma única chamada e descreveu o uso interativo do `jshell`.
 
 ## Dificuldades e revisões
 
@@ -26,9 +29,17 @@
 - Nos primeiros exercícios de laço, confundiu acumular o valor atual com incrementar o acumulador em 1; corrigiu a implementação e explicou a distinção.
 - Teve dificuldade inicial com a passagem de acumulador entre chamadas recursivas; implementou primeiro a variante com acumulador explícito e depois uma versão que combina os valores no retorno da recursão.
 
+## Auditoria da trilha oficial — conteúdos ainda sem evidência de ensino/demonstração
+
+- **0.1:** algoritmo e entrada/processamento/saída, erros em nível conceitual, `javac` e `java` foram abordados. Ainda precisam ser ensinados/verificados `jshell`, `java Ola.java` (source launcher), sintaxe compacta Java 25/JEP 512 (`void main`, `IO.println/readln`), componentes da forma clássica (`public`, `class`, `static`, `void`, `String[] args`), entrada com `Scanner`/`IO.readln`, formatação (`printf`/`String.format` e `Locale`) e exercícios com entrada e reprodução prática das categorias de erro. Pseudocódigo/fluxograma permanece opcional por decisão do aluno.
+- **0.2:** divisão inteira, `%`, divisão envolvendo `double`, narrowing/cast e centavos inteiros foram praticados. Ainda faltam comprovação de `var`, `final`, convenções de nomes, catálogo de primitivos, overflow, widening, operadores de atribuição/relacionais/lógicos/curto-circuito/ternário, precedência, operações básicas de `String`, métodos de `Math`, leitura/formatação de entrada e exercícios completos de calculadora/conversão/troco da trilha.
+- **0.3:** `if`/`else`, laços, contadores, acumuladores e condição de parada foram praticados. Ainda faltam `switch` clássico e expressão, `do-while`, `break`, `continue`, flag, sentinela, busca linear, laços aninhados, erros clássicos de limite e algoritmos/exercícios previstos (FizzBuzz/tabuada, primos, MDC, CPF e adivinhação), sem evidência de conclusão.
+- **0.4:** métodos, escopo, argumentos/retorno, sobrecarga, recursão, lambdas, interfaces funcionais, referências a métodos e varargs foram praticados. Ainda falta ensinar passagem por valor para primitivos e referências de objetos/arrays, e demonstrar uma função manual `verificar(esperado, obtido)`; vários exercícios intermediários/difíceis oficiais ainda não foram feitos. O `assert` básico foi executado com `-ea`.
+- **0.5:** arrays básicos e `String`/`StringBuilder` foram praticados, mas fora de ordem. Ainda faltam `Arrays.toString`, `sort`, `fill`, `copyOf`, `equals`, matrizes `int[][]`, e concluir/aprofundar a sequência oficial de coleções: `List`, `Set`, `Map`, generics/wrappers, percorrer e ordenar (`list.sort`/`Collections.sort`). O tópico de listas foi apenas apresentado, sem exercício do aluno.
+
 ## Próximo objetivo
 
-- Estudar `List`/`ArrayList`, depois `Set` e `Map`, e os demais conteúdos de coleções no módulo 0.5, um assunto por vez; depois consolidar as práticas restantes da Fase 0.4 conforme a sequência da trilha.
+- Completar as lacunas da revisão do módulo 0.1: componentes da forma clássica de `main`, entrada com `Scanner`, formatação e prática das categorias de erro. Depois seguir para as lacunas do módulo 0.2, respeitando a ordem oficial; retomar os itens de arrays 0.5 antes das coleções.
 
 ## Status
 
