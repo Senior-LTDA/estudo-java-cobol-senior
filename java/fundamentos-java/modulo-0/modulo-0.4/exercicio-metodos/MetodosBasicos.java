@@ -17,10 +17,16 @@ public class MetodosBasicos {
         theBiggerOne = maiorDeTres(5, 10, 5);
         theBiggerOne2 = maiorDeTres(50, 50, 5);
         theBiggerOne3 = maiorDeTres(5, 51, 50);
+
+        assert maiorDeTres(5, 10, 5) == 10 : "O resultado deve ser 10";
+        assert maiorDeTres(15, 10, 5) == 15 : "O resultado deve ser 15";
+        assert maiorDeTres(5, 10, 55) == 55 : "O resultado deve ser 55";
         
         fahrenheitTemperature = celsiusParaFahrenheit(18);
         fahrenheitTemperature2 = celsiusParaFahrenheit(28);
         fahrenheitTemperature3 = celsiusParaFahrenheit(68);
+
+
 
         System.out.println("O número é par: " + isEven);
         System.out.println("O número2 é par: " + isEven2);

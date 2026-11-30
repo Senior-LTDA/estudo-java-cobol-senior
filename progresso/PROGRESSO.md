@@ -3,7 +3,7 @@
 ## Fase atual
 
 - **Fase:** 0 — Lógica de Programação e Sintaxe Básica de Java
-- **Assunto atual:** primeiros testes sem framework (módulo 0.4)
+- **Assunto atual:** arrays — módulo 0.5
 - **Metodologia:** exercícios práticos implementados diretamente em Java 25; pseudocódigo e fluxogramas são recursos opcionais. Antes de fazer perguntas de compreensão, explicar o conceito e dar exemplos suficientes; nunca cobrar uma explicação sobre conteúdo ainda não ensinado.
 
 ## Conteúdos demonstrados
@@ -14,6 +14,7 @@
 - **0.4 — Métodos, escopo, sobrecarga e recursão:** implementou métodos com parâmetros e retorno, sobrecarga por listas de parâmetros diferentes e recursão com caso base. Os exercícios de soma recursiva e fatorial foram compilados e executados; explicou a propagação do acumulador e os casos base `0` e `1` do fatorial.
 - **Lambdas introdutórias e referências a métodos:** implementou e executou `Predicate<Integer>`, `Function<Integer, Integer>`, `Consumer<Integer>` e `Supplier<Integer>`; comparou lambda com referência a método estático e explicou compatibilidade pela assinatura da interface funcional.
 - **Varargs:** implementou soma de zero, um ou vários valores e busca do maior valor; revisou a necessidade de tratar a ausência de argumentos antes de acessar o primeiro elemento. A busca atual percorre os valores em O(n); o comportamento para chamada vazia foi discutido, sem exigir tratamento de exceções ainda não ensinado.
+- **Primeira verificação sem framework:** escreveu `assert` para testar os três casos em que cada posição é o maior argumento de `maiorDeTres`; os asserts passaram quando executados com `-ea`. O aprofundamento de testes fica para o ponto apropriado da formação.
 
 ## Dificuldades e revisões
 
@@ -24,7 +25,7 @@
 
 ## Próximo objetivo
 
-- Estudar verificações manuais e `assert` sem framework; depois consolidar as práticas restantes da Fase 0.4 e aplicar lambdas a coleções após estudar os fundamentos de coleções no módulo 0.5.
+- Estudar arrays, strings e coleções básicas no módulo 0.5, um assunto por vez; depois consolidar as práticas restantes da Fase 0.4 conforme a sequência da trilha.
 
 ## Status
 
