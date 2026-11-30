@@ -3,7 +3,7 @@
 ## Fase atual
 
 - **Fase:** 0 — Lógica de Programação e Sintaxe Básica de Java
-- **Assunto atual:** prática restante do módulo 0.4 — composição de métodos, recursão e lambdas, respeitando a sequência das coleções no módulo 0.5
+- **Assunto atual:** primeiros testes sem framework (módulo 0.4)
 - **Metodologia:** exercícios práticos implementados diretamente em Java 25; pseudocódigo e fluxogramas são recursos opcionais. Antes de fazer perguntas de compreensão, explicar o conceito e dar exemplos suficientes; nunca cobrar uma explicação sobre conteúdo ainda não ensinado.
 
 ## Conteúdos demonstrados
@@ -13,6 +13,7 @@
 - **0.3 — Controle de fluxo: condicionais e laços:** demonstrou contadores, acumuladores, limites de repetição e condições compostas em exercícios de soma, validação de saque e contagem/soma de números. Os programas foram revisados e executados; explicou corretamente a diferença entre contador e acumulador.
 - **0.4 — Métodos, escopo, sobrecarga e recursão:** implementou métodos com parâmetros e retorno, sobrecarga por listas de parâmetros diferentes e recursão com caso base. Os exercícios de soma recursiva e fatorial foram compilados e executados; explicou a propagação do acumulador e os casos base `0` e `1` do fatorial.
 - **Lambdas introdutórias e referências a métodos:** implementou e executou `Predicate<Integer>`, `Function<Integer, Integer>`, `Consumer<Integer>` e `Supplier<Integer>`; comparou lambda com referência a método estático e explicou compatibilidade pela assinatura da interface funcional.
+- **Varargs:** implementou soma de zero, um ou vários valores e busca do maior valor; revisou a necessidade de tratar a ausência de argumentos antes de acessar o primeiro elemento. A busca atual percorre os valores em O(n); o comportamento para chamada vazia foi discutido, sem exigir tratamento de exceções ainda não ensinado.
 
 ## Dificuldades e revisões
 
@@ -23,7 +24,7 @@
 
 ## Próximo objetivo
 
-- Consolidar as práticas restantes da Fase 0.4; aplicar lambdas a coleções após estudar os fundamentos de coleções no módulo 0.5.
+- Estudar verificações manuais e `assert` sem framework; depois consolidar as práticas restantes da Fase 0.4 e aplicar lambdas a coleções após estudar os fundamentos de coleções no módulo 0.5.
 
 ## Status
 
