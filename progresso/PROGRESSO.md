@@ -5,6 +5,7 @@
 - **Fase:** 0 — Lógica de Programação e Sintaxe Básica de Java
 - **Assunto atual:** arrays — módulo 0.5
 - **Metodologia:** exercícios práticos implementados diretamente em Java 25; pseudocódigo e fluxogramas são recursos opcionais. Antes de fazer perguntas de compreensão, explicar o conceito e dar exemplos suficientes; nunca cobrar uma explicação sobre conteúdo ainda não ensinado.
+- **Organização dos exercícios:** antes de cada exercício prático, indicar o caminho exato da pasta e do arquivo que o aluno deve criar para depois enviar/revisar; não criar nem editar arquivos de código do aluno.
 
 ## Conteúdos demonstrados
 
@@ -15,6 +16,7 @@
 - **Lambdas introdutórias e referências a métodos:** implementou e executou `Predicate<Integer>`, `Function<Integer, Integer>`, `Consumer<Integer>` e `Supplier<Integer>`; comparou lambda com referência a método estático e explicou compatibilidade pela assinatura da interface funcional.
 - **Varargs:** implementou soma de zero, um ou vários valores e busca do maior valor; revisou a necessidade de tratar a ausência de argumentos antes de acessar o primeiro elemento. A busca atual percorre os valores em O(n); o comportamento para chamada vazia foi discutido, sem exigir tratamento de exceções ainda não ensinado.
 - **Primeira verificação sem framework:** escreveu `assert` para testar os três casos em que cada posição é o maior argumento de `maiorDeTres`; os asserts passaram quando executados com `-ea`. O aprofundamento de testes fica para o ponto apropriado da formação.
+- **0.5 — Arrays (introdução):** implementou e executou um array de cinco valores `long`, percorreu-o com `for-each`, imprimiu cada elemento e acumulou a soma (1.855 centavos). Explicou corretamente tamanho, índices de 0 a 4 e o erro de acessar `array[array.length]`; ainda está consolidando a condição de limite no `for` indexado.
 
 ## Dificuldades e revisões
 
