@@ -3,7 +3,7 @@
 ## Fase atual
 
 - **Fase:** 0 — Lógica de Programação e Sintaxe Básica de Java
-- **Assunto atual:** componentes da forma clássica de um programa Java — revisão do módulo 0.1
+- **Assunto atual:** erros de compilação, execução e lógica — revisão do módulo 0.1
 - **Metodologia:** exercícios práticos implementados diretamente em Java 25; pseudocódigo e fluxogramas são recursos opcionais. Antes de fazer perguntas de compreensão, explicar o conceito e dar exemplos suficientes; nunca cobrar uma explicação sobre conteúdo ainda não ensinado.
 - **Conferência da trilha:** no início de cada módulo, reler a seção correspondente em `materiais/Trilha_Java_25_Spring_Boot_4_2_0_Final_2026.md`, decompor os conteúdos e exercícios previstos em uma checklist de acompanhamento e só avançar após cobrir os itens da sequência. Não omitir conteúdos do documento.
 - **Organização dos exercícios:** antes de cada exercício prático, indicar o caminho exato da pasta e do arquivo que o aluno deve criar para depois enviar/revisar; não criar nem editar arquivos de código do aluno.
@@ -21,6 +21,7 @@
 - **0.5 — `String` e `StringBuilder` (conteúdo apresentado antes da hora):** demonstrou que `String.concat` retorna texto novo sem modificar a string original e montou um resumo com depósito e saque no mesmo `StringBuilder`, convertendo-o para `String` antes da impressão. A sequência será retomada após completar arrays.
 - **0.5 — Listas (`List`/`ArrayList`):** conteúdo introdutório apresentado antes de completar arrays; ainda sem exercício ou demonstração do aluno. Será retomado na ordem oficial.
 - **Revisão 0.1 — modos de execução e fonte compacta:** criou e executou um arquivo compacto com `void main()`, `IO.readln` e `IO.println` usando `java Arquivo.java`; explicou que esse comando compila e executa em uma única chamada e descreveu o uso interativo do `jshell`.
+- **Revisão 0.1 — forma clássica, entrada e formatação:** criou e executou uma classe com `public static void main(String[] args)`, leu nome e ano de nascimento com `Scanner`, e usou `String.format`, `printf`, `%n` e `Locale.of("pt", "BR")` para formatar uma saída. Explicou o papel de `main`, `System.in`, `nextLine`, `nextInt`, `printf`, `String.format` e `Locale`.
 
 ## Dificuldades e revisões
 
