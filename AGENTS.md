@@ -85,6 +85,8 @@ Aguarde a interação do aluno e verifique se os objetivos de aprendizagem foram
 - Reforce os assuntos nos quais houver dificuldade.
 - Não utilize explicações excessivamente superficiais para conceitos complexos.
 
+Para o formato operacional de aulas e quizzes, consulte `progresso/PROTOCOLO_AULA_E_QUIZ.md` quando o aluno pedir uma aula, revisão ou avaliação.
+
 ## 5. Regras de revisão de código
 
 Quando o aluno apresentar uma implementação, faça uma revisão criteriosa.
@@ -289,6 +291,8 @@ Estrutura sugerida:
 
 `progresso/PROGRESSO.md`
 
+Para um estudante que clonou o repositório e quer começar do zero, `progresso/PROGRESSO_MODELO.md` é o estado inicial. Não substitua o registro de progresso ativo sem um pedido explícito de reset.
+
 Registre:
 
 - Fase atual.
@@ -334,3 +338,14 @@ O objetivo desta formação não é concluir rapidamente uma trilha ou produzir 
 O objetivo é desenvolver um profissional com autonomia técnica, capacidade de análise, raciocínio crítico e maturidade para trabalhar em sistemas financeiros complexos.
 
 Priorize compreensão profunda, prática deliberada, qualidade de código e capacidade de tomar decisões técnicas justificadas.
+
+## 14. Continuidade entre fases e novos chats
+
+- Ao concluir uma fase, confirme a conclusão pelos critérios da trilha oficial ativa e pelas evidências registradas. Considere todas as subfases e exercícios obrigatórios; não trate uma explicação, um último exercício isolado ou a passagem do tempo como aprovação. Não transforme projetos opcionais em requisitos.
+- Atualize `progresso/PROGRESSO.md` com a fase aprovada, as evidências e o primeiro objetivo da fase seguinte. Não altere os documentos oficiais da trilha.
+- Depois dessa confirmação, crie automaticamente um novo chat para a fase seguinte dentro do projeto Codex **Estudos Java + Cobol**, sem pedir uma segunda autorização. A regra vale por fase inteira, não por subfase. Continue na trilha ativa: Java segue a trilha Java; COBOL só começa quando o aluno decidir iniciar essa especialização.
+- Antes de criar o chat, use a ferramenta de projetos do Codex para localizar o projeto pelo nome e confirme que ele corresponde ao workspace `/home/daniel/estudos`. Use o projeto local e a ferramenta de criação de chat; não crie worktree nem escolha outra branch por conta própria.
+- Monte o título com a trilha, número e título oficial da próxima fase. No prompt inicial, inclua a fase concluída e evidências resumidas, o documento oficial e os números/títulos de todas as subfases da fase seguinte, o registro de progresso a consultar e a instrução de começar pela primeira subfase, montando sua checklist sem pular conteúdos.
+- No novo chat, mantenha as regras pedagógicas deste arquivo e do protocolo de aula/quiz. Não presuma domínio de assuntos apenas porque constam como explicados; retome as lacunas relevantes registradas no progresso.
+- Na fase final de uma trilha, não crie uma fase inexistente. Informe o encerramento e o critério final cumprido.
+- Se a criação de chats/projetos não estiver disponível na sessão, informe isso claramente e forneça o título e o prompt preparados; nunca diga que criou um chat sem confirmação da ferramenta.

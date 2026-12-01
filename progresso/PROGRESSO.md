@@ -4,7 +4,7 @@
 
 - **Fase:** 0 — Lógica de Programação e Sintaxe Básica de Java
 - **Assunto atual:** revisão das lacunas do módulo 0.2 — tipos, variáveis, operadores e expressões
-- **Metodologia:** exercícios práticos implementados diretamente em Java 25; pseudocódigo e fluxogramas são recursos opcionais. Antes de fazer perguntas de compreensão, explicar o conceito e dar exemplos suficientes; nunca cobrar uma explicação sobre conteúdo ainda não ensinado.
+- **Metodologia:** exercícios práticos implementados diretamente em Java 25; pseudocódigo e fluxogramas são recursos opcionais. Aulas e quizzes seguem `progresso/PROTOCOLO_AULA_E_QUIZ.md`: primeiro ensinar e exemplificar, depois avaliar apenas o que já foi apresentado. Não cobrar explicação de conteúdo não ensinado. Ao concluir uma fase inteira pelos critérios oficiais e evidências do aluno, registrar a aprovação e criar um novo chat para a próxima fase no projeto Codex **Estudos Java + Cobol**; nunca abrir chat por subfase.
 - **Conferência da trilha:** no início de cada módulo, reler a seção correspondente em `materiais/Trilha_Java_25_Spring_Boot_4_2_0_Final_2026.md`, decompor os conteúdos e exercícios previstos em uma checklist de acompanhamento e só avançar após cobrir os itens da sequência. Não omitir conteúdos do documento.
 - **Organização dos exercícios:** antes de cada exercício prático, indicar o caminho exato da pasta e do arquivo que o aluno deve criar para depois enviar/revisar; não criar nem editar arquivos de código do aluno.
 
