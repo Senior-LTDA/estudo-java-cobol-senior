@@ -3,7 +3,7 @@
 ## Fase atual
 
 - **Fase:** 0 — Lógica de Programação e Sintaxe Básica de Java
-- **Assunto atual:** erros de compilação, execução e lógica — revisão do módulo 0.1
+- **Assunto atual:** revisão das lacunas do módulo 0.2 — tipos, variáveis, operadores e expressões
 - **Metodologia:** exercícios práticos implementados diretamente em Java 25; pseudocódigo e fluxogramas são recursos opcionais. Antes de fazer perguntas de compreensão, explicar o conceito e dar exemplos suficientes; nunca cobrar uma explicação sobre conteúdo ainda não ensinado.
 - **Conferência da trilha:** no início de cada módulo, reler a seção correspondente em `materiais/Trilha_Java_25_Spring_Boot_4_2_0_Final_2026.md`, decompor os conteúdos e exercícios previstos em uma checklist de acompanhamento e só avançar após cobrir os itens da sequência. Não omitir conteúdos do documento.
 - **Organização dos exercícios:** antes de cada exercício prático, indicar o caminho exato da pasta e do arquivo que o aluno deve criar para depois enviar/revisar; não criar nem editar arquivos de código do aluno.
@@ -22,6 +22,7 @@
 - **0.5 — Listas (`List`/`ArrayList`):** conteúdo introdutório apresentado antes de completar arrays; ainda sem exercício ou demonstração do aluno. Será retomado na ordem oficial.
 - **Revisão 0.1 — modos de execução e fonte compacta:** criou e executou um arquivo compacto com `void main()`, `IO.readln` e `IO.println` usando `java Arquivo.java`; explicou que esse comando compila e executa em uma única chamada e descreveu o uso interativo do `jshell`.
 - **Revisão 0.1 — forma clássica, entrada e formatação:** criou e executou uma classe com `public static void main(String[] args)`, leu nome e ano de nascimento com `Scanner`, e usou `String.format`, `printf`, `%n` e `Locale.of("pt", "BR")` para formatar uma saída. Explicou o papel de `main`, `System.in`, `nextLine`, `nextInt`, `printf`, `String.format` e `Locale`.
+- **Revisão 0.1 — categorias de erro na prática:** produziu e classificou um erro de compilação (`incompatible types`), um erro de execução (`ArithmeticException` por divisão inteira por zero) e um erro de lógica (saldo de 1.000 centavos mais saque de 200 resultando incorretamente em 1.200, em vez de 800). Explicou em qual etapa cada problema é percebido.
 
 ## Dificuldades e revisões
 
@@ -40,7 +41,7 @@
 
 ## Próximo objetivo
 
-- Completar as lacunas da revisão do módulo 0.1: componentes da forma clássica de `main`, entrada com `Scanner`, formatação e prática das categorias de erro. Depois seguir para as lacunas do módulo 0.2, respeitando a ordem oficial; retomar os itens de arrays 0.5 antes das coleções.
+- Retomar as lacunas do módulo 0.2, começando por variáveis, `var`, `final`, convenções de nomes e tipos primitivos; avançar na sequência oficial antes de retornar aos utilitários de arrays e às coleções.
 
 ## Status
 
