@@ -3,7 +3,7 @@
 ## Fase atual
 
 - **Fase:** 0 — Lógica de Programação e Sintaxe Básica de Java
-- **Assunto atual:** operadores relacionais — módulo 0.2
+- **Assunto atual:** operadores lógicos e curto-circuito — módulo 0.2
 - **Metodologia:** exercícios práticos implementados diretamente em Java 25; pseudocódigo e fluxogramas são recursos opcionais. Aulas e quizzes seguem `progresso/PROTOCOLO_AULA_E_QUIZ.md`: primeiro ensinar e exemplificar, depois avaliar apenas o que já foi apresentado. Não cobrar explicação de conteúdo não ensinado. Ao concluir uma fase inteira pelos critérios oficiais e evidências do aluno, registrar a aprovação e criar um novo chat para a próxima fase no projeto Codex **Estudos Java + Cobol**; nunca abrir chat por subfase.
 - **Conferência da trilha:** no início de cada módulo, reler a seção correspondente em `materiais/Trilha_Java_25_Spring_Boot_4_2_0_Final_2026.md`, decompor os conteúdos e exercícios previstos em uma checklist de acompanhamento e só avançar após cobrir os itens da sequência. Não omitir conteúdos do documento.
 - **Organização dos exercícios:** antes de cada exercício prático, indicar o caminho exato da pasta e do arquivo que o aluno deve criar para depois enviar/revisar; não criar nem editar arquivos de código do aluno.
@@ -29,6 +29,7 @@
 - **Revisão 0.2 — overflow de `int`:** executou o caso partindo de `Integer.MAX_VALUE - 1`; observou a sequência `2147483646`, `2147483647` e `-2147483648`. Explicou o efeito no saldo e que `long` aumenta, mas não elimina, a faixa finita.
 - **Revisão 0.2 — widening:** compilou e executou `int` atribuído a `long` e `double`, e passou um argumento `int` para método que recebe `long`. Explicou que todos os valores de `int` cabem em `long`, que a variável de origem mantém seu tipo e que alguns valores grandes de `long` perdem precisão ao serem convertidos para `double`.
 - **Revisão 0.2 — atribuição e atualização:** implementou `=`, `+=` e `++` no saldo e no contador; o laço executou duas movimentações e ambas as formas de soma produziram 1.400 centavos. Explicou corretamente a atribuição, a equivalência simples de `+=` e `saldo = saldo + deposito`, e o incremento. No exercício, usou `int` onde a instrução pedia `long`; demonstrou os operadores, mas fica registrada a divergência do tipo solicitado.
+- **Revisão 0.2 — operadores relacionais:** implementou e executou as seis comparações. Demonstrou igualdade em `100 == 100`, um centavo acima (`101 > 100`) e um abaixo (`99 < 100`); a resposta explica que comparação produz `boolean`.
 
 ## Dificuldades e revisões
 
@@ -40,14 +41,14 @@
 ## Auditoria da trilha oficial — conteúdos ainda sem evidência de ensino/demonstração
 
 - **0.1:** algoritmo e entrada/processamento/saída, erros em nível conceitual, `javac` e `java` foram abordados. Ainda precisam ser ensinados/verificados `jshell`, `java Ola.java` (source launcher), sintaxe compacta Java 25/JEP 512 (`void main`, `IO.println/readln`), componentes da forma clássica (`public`, `class`, `static`, `void`, `String[] args`), entrada com `Scanner`/`IO.readln`, formatação (`printf`/`String.format` e `Locale`) e exercícios com entrada e reprodução prática das categorias de erro. Pseudocódigo/fluxograma permanece opcional por decisão do aluno.
-- **0.2:** variáveis, `var`, `final`, convenções de nomes, catálogo de primitivos, overflow de `int`, divisão inteira, `%`, divisão envolvendo `double`, narrowing/cast, widening, centavos inteiros e operadores de atribuição (`=`, `+=`, `++`) foram praticados. Ainda faltam operadores relacionais/lógicos/curto-circuito/ternário, precedência, operações básicas de `String`, métodos de `Math`, leitura/formatação de entrada e exercícios completos de calculadora/conversão/troco da trilha.
+- **0.2:** variáveis, `var`, `final`, convenções de nomes, catálogo de primitivos, overflow de `int`, divisão inteira, `%`, divisão envolvendo `double`, narrowing/cast, widening, centavos inteiros, atribuição (`=`, `+=`, `++`) e operadores relacionais foram praticados. Ainda faltam operadores lógicos/curto-circuito/ternário, precedência, operações básicas de `String`, métodos de `Math`, leitura/formatação de entrada e exercícios completos de calculadora/conversão/troco da trilha.
 - **0.3:** `if`/`else`, laços, contadores, acumuladores e condição de parada foram praticados. Ainda faltam `switch` clássico e expressão, `do-while`, `break`, `continue`, flag, sentinela, busca linear, laços aninhados, erros clássicos de limite e algoritmos/exercícios previstos (FizzBuzz/tabuada, primos, MDC, CPF e adivinhação), sem evidência de conclusão.
 - **0.4:** métodos, escopo, argumentos/retorno, sobrecarga, recursão, lambdas, interfaces funcionais, referências a métodos e varargs foram praticados. Ainda falta ensinar passagem por valor para primitivos e referências de objetos/arrays, e demonstrar uma função manual `verificar(esperado, obtido)`; vários exercícios intermediários/difíceis oficiais ainda não foram feitos. O `assert` básico foi executado com `-ea`.
 - **0.5:** arrays básicos e `String`/`StringBuilder` foram praticados, mas fora de ordem. Ainda faltam `Arrays.toString`, `sort`, `fill`, `copyOf`, `equals`, matrizes `int[][]`, e concluir/aprofundar a sequência oficial de coleções: `List`, `Set`, `Map`, generics/wrappers, percorrer e ordenar (`list.sort`/`Collections.sort`). O tópico de listas foi apenas apresentado, sem exercício do aluno.
 
 ## Próximo objetivo
 
-- Estudar operadores relacionais da seção 0.2; depois operadores lógicos, curto-circuito, ternário e precedência, seguindo a ordem oficial e sem avançar sem demonstração do aluno.
+- Estudar operadores lógicos e curto-circuito da seção 0.2; depois ternário e precedência, seguindo a ordem oficial e sem avançar sem demonstração do aluno.
 
 ## Status
 
