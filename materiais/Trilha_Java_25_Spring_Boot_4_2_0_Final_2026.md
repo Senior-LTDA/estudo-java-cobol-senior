@@ -72,6 +72,18 @@ Recomendação aceita: havia diferença entre *começar do zero na linguagem* e 
 6. **Exercício ATM:** o PIN é explicitamente fictício e didático; não ensina autenticação real. Também foi observado que `assert` exige `-ea`.
 7. **Migração Boot 4.2:** adicionadas as alterações relevantes da release (remoção de APIs já depreciadas no Boot 4.0, depreciação do suporte a `RestTemplate`/`TestRestTemplate`, propriedades Tomcat, limites multipart no WebFlux e mudança do builder padrão Buildpacks). O roteiro pede consultar release notes e fixar builder/run image para builds reprodutíveis.
 
+## 📝 Registro de Ajustes — Revisão 5 (Auditoria frente à Ementa Java + IA)
+
+Após comparação detalhada ponto a ponto com a [Ementa Engenharia de Software com Java + IA](Engenheiro_java_IA.md), os conteúdos ausentes ou apenas superficiais foram incorporados preservando a numeração existente:
+1. **Evolução da plataforma e APIs essenciais:** timeline Java 8 → 25 LTS (`1.1`); `LinkedList` vs `ArrayList` vs `ArrayDeque`, `LinkedHashSet`/`TreeSet`, matriz de escolha de coleções concorrentes e interfaces funcionais completas (`2.3`); `Optional` idiomático e NIO.2 avançado (`2.4`); novo **módulo `2.5`** (Reflection, Annotations e Annotation Processing, Regex, Networking nativo com `HttpClient`/`Socket` e Serialização Java vs formatos modernos).
+2. **Concorrência completa:** ciclo de vida de `Thread`, `Runnable`/`Callable`, `synchronized`/`wait`/`notify` e Synchronizers (`ReadWriteLock`, `StampedLock`, `CountDownLatch`, `CyclicBarrier`, `Phaser`) em `3.1`; novo **módulo `3.3`** (`ExecutorService`, `ThreadPoolExecutor`, **Fork/Join Framework** e **`CompletableFuture`**).
+3. **Build, Patterns e Arquitetura:** **Gradle (Kotlin DSL)** e diferenças vs Maven, **PMD/SonarQube** e setup multi-módulo em **IntelliJ IDEA e Eclipse** (`4.1`); padrão **`Prototype`** (`4.3`); comparativo Arquitetura em Camadas vs Clean/Hexagonal (`4.4`).
+4. **Ecossistema Backend (WebFlux + Quarkus):** novo **módulo `5.4`** (Programação Reativa com **Spring WebFlux / Reactor**) e novo **módulo `5.5`** (**Quarkus**: REST, Quarkus Security/JWT, **Panache**, GraalVM nativa e Kubernetes Native).
+5. **Dados, Persistência, Mensageria e Comunicação:** Modelagem Relacional (MER/DER, normalização), **JPQL vs Native Queries** e **Jakarta Data** (`6.1`); **Liquibase** (`6.2`); **Apache Cassandra** e **Neo4j** (`6.3`); **gRPC** prático (`7.2`); **AssertJ**, **`@QuarkusTest`** e Test Data-Driven (`8.1`); **SonarQube** (`8.3`); **Event Sourcing** aprofundado (`9.3`); novo **módulo `9.4`** (**RabbitMQ / AMQP** vs Kafka).
+6. **Infraestrutura, Cloud, System Design & IA:** **Podman** (`11.1`); **Pods/ReplicaSets** explícitos (`11.2`); **Jenkins**, **AWS S3, Lambda e DynamoDB** (`11.3`); Software Architecture vs Design, escalabilidade vertical/horizontal, **Load Balancers**, **Memcached** e replicação (`12.1`); estudos de caso de **Reservas**, **Feeds** e **E-commerce** (`12.3`); **IA Preditiva vs Generativa**, RAG aprofundado (`13.1`) e novo **módulo `13.3`** (**LangChain4j**, **Agents** multi-passo, **MCP distribuído** e produção/cache semântico).
+7. **Carreira e Entrevistas:** nova **Fase 14** (LinkedIn, Social Selling, GitHub/Portfólio, níveis Junior a Staff/Principal/Manager, STAR, Live Coding, defesa de arquitetura e negociação salarial).
+8. **Front-End em trilha separada:** o módulo 3 da ementa (**React**) foi movido para uma trilha independente com adição de **Angular** e integração Java em [`Trilha_FrontEnd_React_Angular_Java_Integracao_2026.md`](Trilha_FrontEnd_React_Angular_Java_Integracao_2026.md).
+
 ## 🧭 Radar de Versões (verificado em 20/nov/2026)
 
 | Componente | Situação em 20/nov/2026 | Impacto na trilha |
@@ -92,19 +104,20 @@ Recomendação aceita: havia diferença entre *começar do zero na linguagem* e 
 ## 📌 Visão Geral dos Módulos
 
 - [ ] **Fase 0:** Lógica de Programação e Sintaxe Básica de Java (variáveis, operadores, condicionais, laços, métodos, estruturas de dados e POO básica)
-- [ ] **Fase 1:** Fundamentos da JVM 25, Memória, Recursos do Java 25 LTS e Diagnóstico/Performance
-- [ ] **Fase 2:** POO Profunda, Generics, Collections, Programação Funcional, Exceções e `java.time`
-- [ ] **Fase 3:** Concorrência Moderna: Virtual Threads, Scoped Values e Structured Concurrency (preview)
-- [ ] **Fase 4:** Build Tools, Modularidade e **Engenharia de Software** (SOLID/Clean Code, Design Patterns, DDD/Hexagonal, DTOs)
-- [ ] **Fase 5:** Spring Framework 7.1 & Spring Boot 4.2.0 sob o Capô (IoC, AOT, Null-Safety) e Migração 3.5 → 4.x
-- [ ] **Fase 6:** Persistência Corporativa: JDBC, JPA/Hibernate 7, Spring Data, SQL, Transações e Isolamento
-- [ ] **Fase 7:** Design de APIs REST (DTOs, Versionamento), Clientes Resilientes (RFC 9457) e Spring Security 7.2
-- [ ] **Fase 8:** Testes (JUnit 6, Mockito, Testcontainers, Spring Modulith, ArchUnit) e Estratégia de Testes de Sênior
-- [ ] **Fase 9:** Mensageria (Kafka, Outbox), Sagas/CQRS, Cache e Resiliência
+- [ ] **Fase 1:** Fundamentos da JVM 25, Evolução do Java, Memória, Recursos do Java 25 LTS e Diagnóstico/Performance
+- [ ] **Fase 2:** POO Profunda, Generics, Collections, Programação Funcional, Exceções, `java.time`, Reflection, Regex, Networking e Serialização
+- [ ] **Fase 3:** Concorrência Moderna e Clássica: Threads, Synchronizers, Virtual Threads, Scoped Values, Executors, Fork/Join e `CompletableFuture`
+- [ ] **Fase 4:** Build Tools (Maven & Gradle), IDEs, Modularidade e **Engenharia de Software** (SOLID/Clean Code, Design Patterns, DDD/Hexagonal, DTOs)
+- [ ] **Fase 5:** Spring Framework 7.1, Spring Boot 4.2.0, WebFlux (Reativo), **Quarkus** (Panache/GraalVM) e Migração 3.5 → 4.x
+- [ ] **Fase 6:** Modelagem Relacional e Persistência Corporativa: JDBC, JPA/Hibernate 7, **Jakarta Data**, SQL, Flyway/**Liquibase**, Transações e NoSQL (Redis, MongoDB, **Cassandra, Neo4j**)
+- [ ] **Fase 7:** Design de APIs REST (DTOs, Versionamento), gRPC, Clientes Resilientes (RFC 9457) e Spring Security 7.2
+- [ ] **Fase 8:** Testes (JUnit 6, AssertJ, Mockito, Testcontainers, Quarkus, Spring Modulith, ArchUnit, Sonar) e Estratégia de Testes de Sênior
+- [ ] **Fase 9:** Mensageria (**Kafka**, **RabbitMQ**, Outbox), Sagas/CQRS/Event Sourcing, Cache e Resiliência
 - [ ] **Fase 10:** Observabilidade (OpenTelemetry), SLOs/Operação e Alta Performance na JVM 25
-- [ ] **Fase 11:** Entrega e Plataforma: Docker, Kubernetes, CI/CD e Cloud
-- [ ] **Fase 12:** System Design, Arquitetura de Soluções e Prática de Sênior
-- [ ] **Fase 13:** IA no Backend (Spring AI 2.1, RAG, MCP) e Engenharia Assistida por IA
+- [ ] **Fase 11:** Entrega e Plataforma: Docker, **Podman**, Kubernetes, CI/CD (GitHub Actions/**Jenkins**) e Cloud (**AWS S3/Lambda/DynamoDB**)
+- [ ] **Fase 12:** System Design, Arquitetura de Soluções, Estudos de Caso e Prática de Sênior
+- [ ] **Fase 13:** IA no Backend (Spring AI 2.1, **LangChain4j**, RAG, **Agents**, MCP) e Engenharia Assistida por IA
+- [ ] **Fase 14:** Carreira Sênior, Mercado, LinkedIn/Portfólio, Níveis de Engenharia e Entrevistas Técnicas/Salariais
 
 ---
 
@@ -235,9 +248,10 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
 
 # Fase 1: Fundamentos da JVM 25, Gerenciamento de Memória, Java 25 LTS e Diagnóstico
 
-### 1.1 Arquitetura da JVM 25, Compact Object Headers, AOT Cache e Garbage Collection
+### 1.1 Arquitetura da JVM 25, Evolução do Java, Compact Object Headers, AOT Cache e Garbage Collection
 - **Explicação Detalhada:**  
   Diferente do PHP que reinicia o estado a cada requisição HTTP, uma aplicação Java roda continuamente dentro da **JVM (Java Virtual Machine)**.
+  - **Evolução do Java e da plataforma:** Java nasceu como uma linguagem orientada a objetos portável ("Write Once, Run Anywhere") e evoluiu para uma das principais plataformas corporativas graças ao ecossistema, compatibilidade binária retroativa e modernização contínua da linguagem e da JVM em ciclos semestrais e versões **LTS**: **Java 8** (Lambdas, Streams, `java.time`, remoção de PermGen → Metaspace), **Java 11** (`var`, `HttpClient` padrão, ZGC experimental), **Java 17** (`record`, `sealed`, *text blocks*, encapsulamento forte de internos), **Java 21** (*Virtual Threads*, *Pattern Matching* para `switch`, *Sequenced Collections*) e **Java 25 LTS** (*Compact Object Headers*, *AOT Cache*, *Scoped Values*, *Flexible Constructor Bodies* e JFR avançado).
   - **Compilação em Duas Etapas e AOT Cache (JEPs 514 & 515):** O compilador (`javac`) transforma arquivos `.java` em `.class` (**Bytecode**, versão major 69 no Java 25). Em tempo de execução, o *ClassLoader* carrega esses bytecodes, o interpretador os executa e o **JIT (Just-In-Time Compiler - C1/C2)** compila trechos quentes (*hotspots*) diretamente em código de máquina nativo. No Java 25, o **Ahead-of-Time (AOT) Cache** permite gravar em um único comando o estado de classes carregadas e vinculadas durante um treino, reduzindo drasticamente o tempo de startup e o aquecimento (warmup) da aplicação. *Regra de ouro:* o cache só vale para o **mesmo JDK e o mesmo classpath** do treino — gere-o no *build* da imagem, não em runtime.
   - **Áreas de Memória e Compact Object Headers (JEP 519):**
     - **Stack (Pilha):** Exclusiva por *thread*. Armazena chamadas de métodos (*stack frames*), variáveis locais primitivas e referências para objetos.
@@ -291,12 +305,13 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
 
 > **Nota:** a POO básica (classes, herança, polimorfismo, interfaces), as coleções básicas, as lambdas e o tratamento básico de exceções estão na **Fase 0**; aqui você aprofunda contratos de objetos, *generics*, os bastidores das coleções, programação funcional e o design de exceções e de tempo.
 
-### 2.1 Contrato `equals()` e `hashCode()`, `Comparable` e `Comparator`
+### 2.1 POO Profunda: Composição vs Herança, Contrato `equals()` e `hashCode()`, `Comparable` e `Comparator`
 - **Explicação Detalhada:**  
-  Estruturas como `HashMap`, `HashSet` e `ConcurrentHashMap` dependem do contrato matemático: se `a.equals(b)` é `true`, então `a.hashCode() == b.hashCode()` **deve** ser `true`. Quebrar esse contrato usando atributos mutáveis no cálculo de hash faz com que objetos se tornem ilocalizáveis em coleções hash.
+  - **Composição vs. Herança e redução de acoplamento:** herança forte (`extends`) acopla a subclasse aos detalhes internos da superclasse e tende a quebrar o Princípio de Substituição de Liskov (*Fragile Base Class*). Prefira **composição** (delegar comportamento para interfaces injetadas) combinada a **interfaces e classes abstratas** bem delimitadas para construir código extensível com baixo acoplamento.
+  - **Contrato `equals()`/`hashCode()` e ordenação:** estruturas como `HashMap`, `HashSet` e `ConcurrentHashMap` dependem do contrato matemático: se `a.equals(b)` é `true`, então `a.hashCode() == b.hashCode()` **deve** ser `true`. Quebrar esse contrato usando atributos mutáveis no cálculo de hash faz com que objetos se tornem ilocalizáveis em coleções hash.
 - **Exercícios:**
   - **Fácil:** Crie uma classe `ContaBancaria` implementando `Objects.equals()`, `Objects.hash()` e `Comparable<ContaBancaria>`.
-  - **Intermediário:** Provoque a perda de um objeto dentro de um `HashSet` alterando um campo mutável usado no `hashCode()` e depois corrija o design tornando a identidade imutável.
+  - **Intermediário:** Provoque a perda de um objeto dentro de um `HashSet` alterando um campo mutável usado no `hashCode()` e depois corrija o design tornando a identidade imutável; em outro exercício, refatore uma hierarquia com herança rígida (ex.: `ContaComTaxa` herdando de `ContaCorrente` herdando de `Conta`) para **composição + interface `PoliticaDeTarifa`**.
   - **Difícil:** Construa uma cadeia complexa de ordenação com `Comparator.comparing(...).thenComparing(...)` e `Comparator.nullsLast(...)` para priorizar lotes de liquidação financeira por criticidade, valor decrescente e data de vencimento.
 
 ### 2.2 Generics Avançados e Wildcards (Regra PECS)
@@ -309,41 +324,60 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
   - **Intermediário:** Escreva um copiador genérico de lotes seguindo rigorosamente `Collection<? extends T> origem, Collection<? super T> destino`.
   - **Difícil:** Implemente um barramento de eventos em memória (*Typed Event Bus*) usando `Class<T>` como chave e listas de handlers genéricos (`Consumer<T>`), sem nenhum warning de *unchecked cast*.
 
-### 2.3 Collections Framework Internals, Streams API e Gatherers
+### 2.3 Collections Framework Internals, Estruturas Concorrentes, Streams API e Gatherers
 - **Explicação Detalhada:**  
-  - Conhecimento de complexidade: `ArrayList` ($O(1)$ acesso por índice), `HashMap` (buckets que evoluem de lista ligada para Árvore Rubro-Negra ao atingir 8 colisões **e** tabela com ao menos 64 posições — antes disso a tabela apenas é redimensionada), `ConcurrentHashMap` (lock granular por bucket + CAS).
-  - **Streams API & Stream Gatherers (JEP 485 — finalizado no Java 24):** Além das operações intermediárias clássicas (`filter`, `map`, `flatMap`), o Java moderno inclui **Stream Gatherers** (`stream.gather(Gatherers.windowFixed(3))`, `Gatherers.fold(...)`, `Gatherers.scan(...)`), permitindo operações intermediárias customizadas e com estado (como janelas deslizantes e médias móveis) dentro de pipelines Stream. `Gatherers.mapConcurrent(...)` executa o mapeamento de forma concorrente, com limite, sobre Virtual Threads.
+  - **Escolha por performance, ordenação e concorrência:**
+    - `List`: **`ArrayList`** ($O(1)$ acesso por índice, contíguo em memória — excelente localidade de cache da CPU) vs **`LinkedList`** (nós dispersos na Heap, pior localidade de cache; para fila/pilha prefira **`ArrayDeque`**) vs **`CopyOnWriteArrayList`** (leituras sem lock, escrita cara copiando o array — só para listas raramente modificadas).
+    - `Set`: **`HashSet`** ($O(1)$ médio, sem ordem), **`LinkedHashSet`** (ordem de inserção), **`TreeSet`** ($O(\log n)$, ordenado por árvore Rubro-Negra) e **`ConcurrentSkipListSet`** (ordenado e thread-safe).
+    - `Map`: **`HashMap`** (buckets que evoluem de lista ligada para Árvore Rubro-Negra ao atingir 8 colisões **e** tabela com ao menos 64 posições — antes disso a tabela apenas é redimensionada), **`LinkedHashMap`** (ordem de inserção ou acesso LRU), **`TreeMap`** ($O(\log n)$ ordenado por chave), **`ConcurrentHashMap`** (lock granular por bucket + CAS) e **`ConcurrentSkipListMap`**.
+    - **Filas concorrentes (`BlockingQueue`):** `ArrayBlockingQueue`, `LinkedBlockingQueue` e `PriorityBlockingQueue` para padrões produtor-consumidor sem *busy-wait*.
+  - **Interfaces Funcionais e Streams API & Stream Gatherers (JEP 485 — finalizado no Java 24):** Além das quatro interfaces base (`Predicate`, `Function`, `Consumer`, `Supplier`), domine `UnaryOperator`, `BinaryOperator`, `BiFunction`, `BiPredicate` e composição funcional (`andThen`, `compose`, `Predicate.and`/`negate`). Além das operações intermediárias clássicas (`filter`, `map`, `flatMap`), o Java moderno inclui **Stream Gatherers** (`stream.gather(Gatherers.windowFixed(3))`, `Gatherers.fold(...)`, `Gatherers.scan(...)`), permitindo operações intermediárias customizadas e com estado (como janelas deslizantes e médias móveis) dentro de pipelines Stream. `Gatherers.mapConcurrent(...)` executa o mapeamento de forma concorrente, com limite, sobre Virtual Threads.
   - **Boas práticas:** Streams não são sempre mais rápidos nem mais legíveis que um `for`; evite efeitos colaterais dentro de pipelines e não use `parallelStream()` sem medir.
 - **Exercícios:**
-  - **Fácil:** Processe uma lista de pedidos utilizando Streams (`filter`, `flatMap`, `groupingBy` e `Collectors.reducing` com `BigDecimal`).
-  - **Intermediário:** Utilize **Stream Gatherers** (`Gatherers.windowSliding()` e `Gatherers.windowFixed()`) para detectar anomalias em uma sequência contínua de transações (ex: 3 transações seguidas acima de R$ 5.000,00 em uma janela deslizante).
-  - **Difícil:** Implemente do zero um cache **LRU (Least Recently Used)** com complexidade $O(1)$ para `get` e `put`, thread-safe e com suporte a expiração por tempo (TTL).
+  - **Fácil:** Processe uma lista de pedidos utilizando Streams (`filter`, `flatMap`, `groupingBy` e `Collectors.reducing` com `BigDecimal`) e compare na prática a ordenação e unicidade entre `HashSet`, `LinkedHashSet`, `TreeSet` e `TreeMap`.
+  - **Intermediário:** Utilize **Stream Gatherers** (`Gatherers.windowSliding()` e `Gatherers.windowFixed()`) para detectar anomalias em uma sequência contínua de transações (ex: 3 transações seguidas acima de R$ 5.000,00 em uma janela deslizante); em um benchmark JMH simples, compare `ArrayList` vs `LinkedList` em iteração e acesso aleatório.
+  - **Difícil:** Implemente do zero um cache **LRU (Least Recently Used)** com complexidade $O(1)$ para `get` e `put`, thread-safe e com suporte a expiração por tempo (TTL), e compare com uma fila de processamento concorrente baseada em `ConcurrentHashMap` + `BlockingQueue`.
 
-### 2.4 Design de Exceções, `java.time` e I/O Moderno (NIO.2)
+### 2.4 Design de Exceções, `Optional`, `java.time` e I/O Moderno (NIO.2)
 - **Explicação Detalhada:**  
   Os erros mais caros em produção costumam vir de **tempo**, **erro mal tratado** e **I/O** — não de algoritmos.
-  - **Exceções:** *checked* vs *unchecked*; traduza exceções de infraestrutura em exceções de domínio **nas fronteiras**; nunca engula exceção (`catch` vazio); preserve a *cause*; não use exceção para fluxo normal (veja `Result<T, E>` em 2.2); mensagens sem dados sensíveis (LGPD); `try-with-resources` para tudo que fecha.
+  - **Exceções, propagação e logging diagnóstico:** *checked* vs *unchecked*; traduza exceções de infraestrutura em exceções de domínio **nas fronteiras**; nunca engula exceção (`catch` vazio); preserve a *cause*; não use exceção para fluxo normal (veja `Result<T, E>` em 2.2); `try-with-resources` para tudo que fecha. Para **logging e diagnóstico** em Java use **SLF4J + Logback** (nunca `System.out.println` em produção), níveis coerentes (`ERROR`, `WARN`, `INFO`, `DEBUG`), placeholders (`log.error("Falha na conta {}", id, ex)` — evita concatenação desnecessária e preserva o *stack trace*), **evite o anti-pattern *log-and-rethrow*** (logar a mesma exceção em toda camada polui os logs) e **nunca registre PII ou segredos** (LGPD).
   - **`java.time`:** `Instant` (ponto na linha do tempo — use para persistir e auditar), `LocalDate` (data civil, ex.: vencimento de boleto), `ZonedDateTime`/`OffsetDateTime` (quando o fuso importa), `Duration` vs `Period`. **Injete `java.time.Clock`** para tornar o código testável (nada de `LocalDate.now()` espalhado). Cuidado com fuso (`America/Sao_Paulo`) e com virada de dia/mês em cálculos de prazo e juros.
-  - **`Optional`:** apenas como tipo de **retorno**; nunca em campos, parâmetros ou DTOs.
-  - **I/O:** `Files`/`Path` (NIO.2), `Files.lines()` dentro de `try-with-resources`, charset explícito (`StandardCharsets.UTF_8`).
+  - **`Optional` idiomático:** apenas como tipo de **retorno**; nunca em campos, parâmetros ou DTOs. Evite `isPresent()` + `get()` (que apenas disfarça `null`); use `map`, `flatMap`, `filter`, `orElseThrow`, `ifPresentOrElse` e entenda a diferença de avaliação ansiosa vs preguiçosa entre `orElse(custoso())` e `orElseGet(() -> custoso())`.
+  - **I/O (NIO.2):** `Files`/`Path`, `Files.lines()` dentro de `try-with-resources`, `Files.walk`/`Files.find` para árvores de diretórios, `FileChannel`/`ByteBuffer` e `WatchService` (awareness), sempre com charset explícito (`StandardCharsets.UTF_8`).
 - **Exercícios:**
-  - **Fácil:** Crie uma hierarquia de exceções de domínio (`SaldoInsuficienteException`, `ContaBloqueadaException`) com código de erro estável e traduza uma exceção de infraestrutura na fronteira, preservando a *cause*.
+  - **Fácil:** Crie uma hierarquia de exceções de domínio (`SaldoInsuficienteException`, `ContaBloqueadaException`) com código de erro estável e traduza uma exceção de infraestrutura na fronteira, preservando a *cause* e registrando o erro diagnóstico com **SLF4J/Logback** (`{}` + exceção, sem dados sensíveis e sem *log-and-rethrow*); pratique `Optional` com `map`, `flatMap` e `orElseGet` evitando `get()`.
   - **Intermediário:** Implemente uma `CalculadoraDeVencimento` (dias úteis + feriados) que receba um `Clock` injetado; teste viradas de mês/ano e fusos diferentes usando `Clock.fixed`.
-  - **Difícil:** Construa um *parser* resiliente de arquivo de remessa: linhas inválidas vão para um arquivo de rejeições com o motivo, sem abortar o lote, usando `Result<T, E>`, `Files.lines()` e `Clock` injetado para validar datas.
+  - **Difícil:** Construa um *parser* resiliente de arquivo de remessa percorrendo um diretório com `Files.walk()`: linhas inválidas vão para um arquivo de rejeições com o motivo, sem abortar o lote, usando `Result<T, E>`, `Files.lines()` e `Clock` injetado para validar datas.
+
+### 2.5 Reflection, Annotations, Regex, Networking Nativo e Serialização
+- **Explicação Detalhada:**  
+  Conhecer as APIs clássicas e modernas da plataforma evita "mágica" quando você trabalha com frameworks como Spring, Hibernate e Jackson.
+  - **Regular Expressions (`java.util.regex`):** `Pattern` e `Matcher`, grupos nomeados (`(?<banco>\d{3})`), quantificadores gananciosos vs relutantes, **pré-compilação** (`private static final Pattern` — jamais compile regex dentro de laços) e risco de **ReDoS (*catastrophic backtracking*)** em entradas não confiáveis.
+  - **Annotations e Reflection (`java.lang.reflect`):** criar anotações customizadas (`@Target`, `@Retention(RetentionPolicy.RUNTIME)` vs `SOURCE`/`CLASS`). **Reflection** permite inspecionar classes, métodos e campos em runtime (base de frameworks legados e testes), mas paga custo de performance, quebra encapsulamento (exige `opens` em módulos JPMS) e dificulta **AOT / GraalVM Native Image**.
+  - **Processamento de Anotações em Compilação (*Annotation Processing*):** `javax.annotation.processing.AbstractProcessor` gera código `.java` durante a compilação (`javac`), sem reflection em runtime (é assim que **MapStruct**, **Lombok** e geradores de *hints* AOT funcionam).
+  - **Networking Nativo:** cliente HTTP moderno **`java.net.http.HttpClient`** (nativo desde Java 11, com HTTP/2, requisições síncronas/assíncronas via `CompletableFuture` e `WebSocket`), além de noções de **`Socket` / `ServerSocket`** (TCP) para entender protocolos, timeouts (`connectTimeout` vs `requestTimeout`) e pools de conexão por baixo dos clientes de framework.
+  - **Serialização Java vs Formatos Modernos:** `java.io.Serializable`, `serialVersionUID` e `ObjectInputStream`. **Alerta crítico de segurança:** a desserialização binária nativa do Java é uma fonte histórica de vulnerabilidades graves (**RCE via *deserialization gadgets*** — OWASP A08); prefira sempre formatos explícitos com schema (**JSON via Jackson 3, Protobuf, Avro**) e use `ObjectInputFilter` se precisar lidar com legado.
+- **Exercícios:**
+  - **Fácil:** Implemente um validador e extrator de linhas digitáveis/chaves Pix e códigos de banco usando `Pattern` pré-compilado com grupos nomeados (`Matcher.group("...")`) e escreva um teste demonstrando a diferença de desempenho entre `String.matches` em loop vs `Pattern` estático.
+  - **Intermediário:** Crie uma anotação `@MascararPii` (`RetentionPolicy.RUNTIME`) e um pequeno formatador via **Reflection** que mascare campos marcados (`cpf`, `email`) ao gerar logs de um objeto; em paralelo, faça uma chamada HTTP real com `java.net.http.HttpClient` (com timeout explícito) consumindo um endpoint JSON.
+  - **Difícil:** Implemente um **Annotation Processor** simples em compilação que valide ou gere uma classe auxiliar de metadados para DTOs anotados com `@ContratoExportavel`, e demonstre em um experimento isolado por que `ObjectInputStream` sem `ObjectInputFilter` é perigoso comparado à desserialização tipada com `record` + Jackson.
 
 ---
 
-# Fase 3: Concorrência Moderna: Virtual Threads, Scoped Values e Structured Concurrency
+# Fase 3: Concorrência Moderna e Clássica: Threads, Synchronizers, Virtual Threads, Executors e `CompletableFuture`
 
-### 3.1 Java Memory Model (JMM), Locks e Instruções CAS
+### 3.1 Fundamentos de Threads, Java Memory Model (JMM), Locks, Synchronizers e CAS
 - **Explicação Detalhada:**  
-  - `volatile`: Garante visibilidade entre threads na memória principal, mas não atomicidade.
-  - `ReentrantLock`: Exclusão mútua com suporte a `tryLock(timeout)` e múltiplas `Condition`.
-  - `AtomicInteger` / `AtomicReference`: Operações *lock-free* via instruções de hardware **CAS (Compare-And-Swap)**.
+  - **Fundamentos de Threads em Java:** execução **concorrente** (intercalação lógica) vs **paralela** (execução simultânea em múltiplos núcleos); ciclo de vida da `Thread` (`NEW`, `RUNNABLE`, `BLOCKED`, `WAITING`, `TIMED_WAITING`, `TERMINATED`), `Runnable` vs `Callable<V>`/`Future<V>`.
+  - **Problemas clássicos de concorrência:** *race conditions*, **deadlock**, *livelock* e *starvation*.
+  - **`synchronized`, `wait`/`notify` e JMM:** monitores intrínsecos, visibilidade *happens-before* e `volatile` (garante visibilidade na memória principal, mas **não** atomicidade de operações compostas como `x++`).
+  - **Locks explícitos e Synchronizers (`java.util.concurrent`):** `ReentrantLock` (suporte a `tryLock(timeout)` e múltiplas `Condition`), `ReadWriteLock` / `StampedLock` (otimizando cenários com muitas leituras), `Semaphore` (controle de acesso limitado), `CountDownLatch` (espera única de N eventos), `CyclicBarrier` (ponto de encontro reutilizável) e `Phaser`.
+  - **`AtomicInteger` / `AtomicReference` / `LongAdder`:** Operações *lock-free* via instruções de hardware **CAS (Compare-And-Swap)**.
 - **Exercícios:**
-  - **Fácil:** Demonstre uma *race condition* com incremento concorrente em `int` comum e corrija utilizando `AtomicLong` / `LongAdder`.
-  - **Intermediário:** Provoque um **Deadlock** clássico entre duas threads disputando locks de duas contas bancárias e resolva aplicando ordenação determinística de IDs de lock.
-  - **Difícil:** Implemente um *Bounded Blocking Buffer* (Produtor-Consumidor) do zero usando `ReentrantLock` e variáveis `Condition` (`notFull`, `notEmpty`).
+  - **Fácil:** Demonstre os estados de ciclo de vida de uma `Thread` e uma *race condition* com incremento concorrente em `int` comum; corrija utilizando `AtomicLong` / `LongAdder` e compare o desempenho sob alta contenção.
+  - **Intermediário:** Provoque um **Deadlock** clássico entre duas threads disputando locks de duas contas bancárias, resolva aplicando ordenação determinística de IDs de lock e utilize `CountDownLatch` (e `ReadWriteLock`) para coordenar um teste de carga concorrente determinístico.
+  - **Difícil:** Implemente um *Bounded Blocking Buffer* (Produtor-Consumidor) do zero usando `ReentrantLock` e variáveis `Condition` (`notFull`, `notEmpty`), garantindo interrupção limpa e zero *starvation*.
 
 ### 3.2 Virtual Threads, Scoped Values (JEP 506) e Structured Concurrency (preview)
 - **Explicação Detalhada:**  
@@ -357,20 +391,33 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
   - **Intermediário:** Substitua o uso legado de `ThreadLocal` por **Scoped Values (`ScopedValue<ContextoRequisicao>` — JEP 506)** propagando `traceId` e `tenantId` através de múltiplas camadas de serviço e **subtarefas de `StructuredTaskScope`**. Demonstre que uma tarefa de um `ExecutorService` comum **não** enxerga o valor e implemente a propagação explícita.
   - **Difícil:** Implemente um agregador de consulta de crédito paralelo utilizando **Structured Concurrency** (`StructuredTaskScope.open()` com políticas de `Joiner`; compile e execute com `--enable-preview`) que consulte simultaneamente três birôs externos, cancelando imediatamente as chamadas pendentes assim que a política de sucesso ou falha crítica for atingida.
 
+### 3.3 Pools de Threads (`ExecutorService`), Fork/Join Framework e `CompletableFuture`
+- **Explicação Detalhada:**  
+  Mesmo com Virtual Threads no Java 25, sistemas reais usam pools clássicos para tarefas **CPU-bound**, agendamento e pipelines assíncronos explícitos.
+  - **`ExecutorService` e `ThreadPoolExecutor`:** por que criar *platform threads* soltas (`new Thread(...)`) esgota memória e CPU. Parametrize `corePoolSize`, `maximumPoolSize`, fila de trabalho limitada (`ArrayBlockingQueue` — cuidado com filas ilimitadas escondendo pressão!), `ThreadFactory` com nomeação clara e `RejectedExecutionHandler` (*CallerRunsPolicy*, *AbortPolicy*); faça **graceful shutdown** (`shutdown()` + `awaitTermination()`). Conheça `ScheduledExecutorService` para tarefas periódicas.
+  - **Fork/Join Framework:** `ForkJoinPool`, `RecursiveTask<V>` e `RecursiveAction`, baseados em *work-stealing* para dividir problemas recursivos **CPU-bound** em subtarefas paralelas (é o motor interno de `parallelStream()` e do pool padrão de `CompletableFuture`).
+  - **`CompletableFuture` e programação assíncrona:** criação (`supplyAsync`, `runAsync` — **sempre passe um executor dedicado em operações de I/O** em vez de travar o `ForkJoinPool.commonPool()`!), composição não bloqueante (`thenApply`, `thenCompose` para encadear futuros, `thenCombine`, `allOf`, `anyOf`) e **tratamento de erros** (`exceptionally`, `handle`, `whenComplete`, `orTimeout`, `completeOnTimeout`). Compare a legibilidade de `CompletableFuture` com Virtual Threads + código imperativo.
+- **Exercícios:**
+  - **Fácil:** Crie um `ThreadPoolExecutor` com fila limitada e `CallerRunsPolicy` + `ThreadFactory` nomeada, submeta 100 tarefas, realize *graceful shutdown* e observe quando a política de rejeição atua; compare com um `ScheduledExecutorService`.
+  - **Intermediário:** Implemente uma agregação financeira pesada (cálculo de risco/simulação Monte Carlo em lote grande) usando **Fork/Join (`RecursiveTask`)** e compare o tempo em 1 thread vs `ForkJoinPool`.
+  - **Difícil:** Orquestre um fluxo assíncrono com **`CompletableFuture`** consultando 3 serviços simulados (cadastro, score e antifraude em paralelo com `allOf`/`thenCombine`), aplicando *timeout* por chamada (`orTimeout`), fallback com `handle()` e um executor dedicado (sem bloquear o `commonPool`); compare em um mini-ADR a mesma solução escrita com Virtual Threads (3.2).
+
 ---
 
 # Fase 4: Build Tools, Modularidade e Engenharia de Software em Java
 
-### 4.1 Maven / Gradle Multi-Módulo, Qualidade de Build, Supply Chain e JPMS
+### 4.1 Maven & Gradle Multi-Módulo, IDEs Profissionais, Qualidade de Build, Supply Chain e JPMS
 - **Explicação Detalhada:**  
-  - Gestão de dependências transitivas, BOM (*Bill of Materials*), `<dependencyManagement>` e isolamento físico entre módulos (`domain`, `application`, `infrastructure`).
+  - **Maven (base primeiro):** ciclo de vida (`validate → compile → test → package → verify → install`), gestão de dependências transitivas, BOM (*Bill of Materials*), `<dependencyManagement>` e isolamento físico entre módulos (`domain`, `application`, `infrastructure`).
+  - **Gradle com Kotlin DSL (`build.gradle.kts`):** modelo baseado em **grafo de tarefas (DAG)**, *convention plugins* (`buildSrc` / `build-logic`), **builds incrementais**, **build cache** (local e remoto) e *Version Catalogs* (`libs.versions.toml`). Entenda as diferenças práticas para o Maven (convenção declarativa XML vs programabilidade e velocidade incremental do Gradle) e quando escolher cada um.
+  - **Ambiente profissional (IntelliJ IDEA e Eclipse):** importação correta de projetos Maven/Gradle multi-módulo, configuração do SDK Java 25, sincronização de formatação (Spotless/EditorConfig), execução de testes por módulo, perfis de execução e **debug remoto (JDWP)**.
   - **Encapsulamento forte via `module-info.java`** (`exports`, `requires`, `opens`). *Realidade de mercado:* aplicações Spring Boot rodam em *classpath mode* e o JPMS é raro em serviços corporativos. Entenda o modelo (e use-o em bibliotecas ou num `domain` puro, se fizer sentido), mas imponha fronteiras no dia a dia com **módulos Maven/Gradle + ArchUnit (módulo 8.2) + Spring Modulith (módulo 8.1)**.
-  - **Qualidade como código:** Spotless (formatação), Checkstyle, SpotBugs, **Error Prone + NullAway** (null-safety em compilação), JaCoCo (cobertura como *gate*, não como meta) e Maven Enforcer (convergência de dependências).
+  - **Qualidade como código:** Spotless (formatação), Checkstyle, **PMD** (regras de design/complexidade), SpotBugs, **Error Prone + NullAway** (null-safety em compilação), JaCoCo (cobertura como *gate*, não como meta), **SonarQube/SonarCloud** (visão contínua de *code smells*, duplicação e *security hotspots*) e Maven Enforcer (convergência de dependências).
   - **Cadeia de suprimentos (*supply chain*):** SBOM (CycloneDX), varredura de vulnerabilidades (OWASP Dependency-Check/Trivy) e atualização automática (Dependabot/Renovate). Use o BOM do Spring Boot para versões e acompanhe CVEs — foi assim que a falha do `InetAddressMatcher` na 7.1.0 (módulo 7.3) chegou aos times.
 - **Exercícios:**
-  - **Fácil:** Crie um projeto Maven multi-módulo onde o módulo `domain` não possui nenhuma dependência externa e exporta apenas seus pacotes públicos via `module-info.java`.
-  - **Intermediário:** Resolva um conflito real de dependências transitivas inspecionando `mvn dependency:tree -Dverbose` e padronize versões via `<dependencyManagement>`.
-  - **Difícil:** Configure um pipeline de build estrito no Maven com **Spotless** (formatação), **Checkstyle**, **SpotBugs**, **Error Prone + NullAway** e **JaCoCo com limite mínimo**, bloqueando o build (`mvn verify`) diante de qualquer violação ou bug estático. Gere o **SBOM CycloneDX** e falhe o build diante de uma CVE crítica.
+  - **Fácil:** Crie um projeto Maven multi-módulo onde o módulo `domain` não possui nenhuma dependência externa e exporta apenas seus pacotes públicos via `module-info.java`; importe e configure o projeto no IntelliJ IDEA ou Eclipse com JDK 25.
+  - **Intermediário:** Resolva um conflito real de dependências transitivas inspecionando `mvn dependency:tree -Dverbose` e padronize versões via `<dependencyManagement>`; em seguida, reproduza o mesmo projeto multi-módulo em **Gradle (Kotlin DSL + `libs.versions.toml`)** e compare o tempo de build incremental (`--build-cache`) com o Maven.
+  - **Difícil:** Configure um pipeline de build estrito no Maven (ou Gradle) com **Spotless**, **Checkstyle**, **PMD**, **SpotBugs**, **Error Prone + NullAway** e **JaCoCo com limite mínimo**, bloqueando o build (`mvn verify` / `gradle check`) diante de qualquer violação ou bug estático. Gere o **SBOM CycloneDX** e falhe o build diante de uma CVE crítica.
 
 ### 4.2 SOLID, Clean Code e Refatoração Segura
 - **Explicação Detalhada:**  
@@ -387,14 +434,14 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
 ### 4.3 Design Patterns (GoF) com Java Moderno — e quando *não* usá-los
 - **Explicação Detalhada:**  
   Padrões são **vocabulário compartilhado** para problemas recorrentes, não metas. Dói duas ou três vezes → considere o padrão (*rule of three*); antes disso, YAGNI.
-  - **Criacionais:** *Factory Method / Abstract Factory* (criação desacoplada do uso), *Builder* (muitos parâmetros opcionais; com `record`s prefira construtor compacto + *static factories*), *Singleton* (no Spring é o **escopo** do bean; Singleton manual com estado global é *anti-pattern*).
+  - **Criacionais:** *Factory Method / Abstract Factory* (criação desacoplada do uso), *Builder* (muitos parâmetros opcionais; com `record`s prefira construtor compacto + *static factories*), *Prototype* (clonagem de configurações/modelos pré-montados — prefira *copy constructors* ou métodos *with* em `record`s às armadilhas de `Object.clone()`/`Cloneable`), *Singleton* (no Spring é o **escopo** do bean; Singleton manual com estado global é *anti-pattern*).
   - **Estruturais:** *Adapter* (base de Portas e Adaptadores), *Decorator* (acrescenta auditoria/cache/métricas sem alterar a classe), *Facade*, *Composite* e *Proxy* (base do AOP do Spring: `@Transactional`, `@Cacheable`).
   - **Comportamentais:** *Strategy* (+ injeção de `Map<Chave, Strategy>`), *Chain of Responsibility*, *Observer* (eventos de aplicação), *Template Method* (`JdbcTemplate`, `RetryTemplate`), *State* (com `sealed interface` + `switch` exaustivo), *Command* e *Specification* (regras compostas com AND/OR/NOT). O *Visitor* clássico foi, em boa parte, substituído por `sealed` + *pattern matching*.
   - **Padrões dentro do próprio Spring:** IoC/DI, Proxy (AOP), Template Method, Factory (`BeanFactory`), Observer (`ApplicationEvent`), Strategy (`PlatformTransactionManager`, `HandlerMethodArgumentResolver`). Reconhecê-los acelera a leitura do código do framework.
   - **Anti-patterns:** *God Object*, *Anemic Domain Model*, *Service Locator*, Singleton global, herança profunda e *over-engineering* (fábrica de fábrica).
 - **Exercícios:**
-  - **Fácil:** Refatore um serviço cheio de `if/else` de regras de tarifação aplicando o padrão **Strategy** com injeção de `Map<TipoConta, TarifaStrategy>`; depois acrescente um **Decorator** que mede/registra a execução sem alterar as estratégias.
-  - **Intermediário:** Implemente uma esteira de análise antifraude usando **Chain of Responsibility** e modele o ciclo de vida do pagamento (`CRIADO → AUTORIZADO → LIQUIDADO/ESTORNADO`) com **State** via `sealed interface` e `switch` exaustivo, tornando transições inválidas difíceis ou impossíveis de expressar.
+  - **Fácil:** Refatore um serviço cheio de `if/else` de regras de tarifação aplicando o padrão **Strategy** com injeção de `Map<TipoConta, TarifaStrategy>`; acrescente um **Decorator** que mede/registra a execução sem alterar as estratégias e pratique **Builder** / **Prototype** (*copy constructor* ou métodos *with* em `record`) para montar variações de configuração de tarifa.
+  - **Intermediário:** Implemente uma esteira de análise antifraude usando **Chain of Responsibility**, encapsule um cliente legado por meio de um **Adapter** e modele o ciclo de vida do pagamento (`CRIADO → AUTORIZADO → LIQUIDADO/ESTORNADO`) com **State** via `sealed interface` e `switch` exaustivo, tornando transições inválidas difíceis ou impossíveis de expressar.
   - **Difícil:** Construa um motor de regras de elegibilidade/precificação combinando **Specification** (AND/OR/NOT), **Strategy** e **Decorator**, com testes parametrizados e um teste ArchUnit proibindo ciclos entre os pacotes de regras. Documente em um parágrafo *por que cada padrão se justifica* — e quais você decidiu **não** usar.
 
 ### 4.4 DDD (Estratégico e Tático) e Arquitetura Hexagonal / Clean Architecture
@@ -403,7 +450,7 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
   - **DDD Estratégico:** *Linguagem Ubíqua*; ***Bounded Contexts*** (um modelo coerente por contexto); *Subdomínios* (core, suporte, genérico — o melhor time vai para o *core*); **Context Map** (*Customer/Supplier*, *Conformist*, *Shared Kernel*, *Anti-Corruption Layer*, *Open Host Service*); *Event Storming* para descobrir eventos, comandos e fronteiras.
   - **DDD Tático:** *Entities* (identidade), *Value Objects* (imutáveis, igualdade por valor — `record`), **Aggregates** (fronteira de consistência: invariantes protegidas pela raiz; referência a outros agregados **por ID**; **uma transação = um agregado**), *Domain Events*, *Domain Services*, *Repositories* (orientados ao domínio, não ao banco) e *Factories*. Evite o **modelo anêmico** (entidades só com getters/setters e toda a lógica no `Service`).
   - **Quando NÃO usar DDD tático:** CRUD sem regras relevantes. DDD custa caro — aplique-o no *core domain*.
-  - **Arquiteturas:** Hexagonal (Portas e Adaptadores), Onion e Clean compartilham a mesma regra de dependência: **tudo aponta para o domínio**. Organize por *feature* (capacidade de negócio), não só por camada técnica. O **monolito modular** (Spring Modulith, módulo 8.1) é o ponto de partida recomendado antes de microsserviços (módulo 12.2).
+  - **Arquiteturas:** **Arquitetura em Camadas (N-Tier)** (Controller → Service → Repository: simples para CRUDs, mas tende a acoplar o negócio ao ORM) vs **Hexagonal (Portas e Adaptadores), Onion e Clean Architecture**, que compartilham a mesma regra de dependência: **tudo aponta para o domínio**. Organize por *feature* (capacidade de negócio), não só por camada técnica. O **monolito modular** (Spring Modulith, módulo 8.1) é o ponto de partida recomendado antes de microsserviços (módulo 12.2).
 - **Exercícios:**
   - **Fácil:** Modele o *Aggregate* `Conta` (raiz) com *Value Objects* (`Money`, `NumeroConta`), invariantes (saldo não negativo; conta encerrada não movimenta) e *Domain Events* (`ContaDebitada`), **sem nenhuma anotação de framework**.
   - **Intermediário:** Faça um *Event Storming* textual do fluxo de **liquidação de Pix** e documente os *Bounded Contexts* e o *Context Map* (em Mermaid), indicando onde entra uma ACL.
@@ -474,22 +521,49 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
   - **Intermediário:** Migre um projeto Boot 3.5 de exemplo para Boot 4.1.3 e depois para 4.2.0 usando as receitas do OpenRewrite; liste o que foi automático e o que exigiu ajuste manual (Jackson 3, `@MockitoBean`, starters e propriedades de configuração).
   - **Difícil:** Prepare o *upgrade path* 4.1.3 → 4.2.0: leia release notes e depreciações, compile com avisos de depreciação como erro, troque `RestTemplate`/`TestRestTemplate` por `RestClient`/`RestTestClient`, revise propriedades Tomcat/WebFlux e o builder de imagens, e configure o CI para compilar e testar nas duas versões.
 
+### 5.4 Programação Reativa com Spring WebFlux e Project Reactor
+- **Explicação Detalhada:**  
+  Embora **Spring MVC + Virtual Threads** resolva com simplicidade a maior parte dos serviços I/O-bound em Java 25, o modelo reativo não bloqueante continua relevante para *streaming*, *SSE (Server-Sent Events)*, gateways de API e controle explícito de **backpressure**.
+  - **Project Reactor:** `Mono<T>` (0 ou 1 elemento) e `Flux<T>` (0..N elementos), *Reactive Streams* (`Publisher`/`Subscriber`), operadores (`map`, `flatMap`, `zip`, `onErrorResume`, `retryWhen`) e schedulers. **Regra crítica:** nunca bloqueie (`.block()`, JDBC síncrono ou `Thread.sleep`) dentro de *event loop threads* do Netty!
+  - **Spring WebFlux:** controllers anotados ou *Router Functions*, `WebClient` reativo e noções de **R2DBC** (driver SQL não bloqueante).
+  - **Decisão arquitetural:** quando escolher **WebFlux** vs **Spring MVC + Virtual Threads** (complexidade de debugging/stack trace e ecossistema bloqueante vs vazão com *streaming* e *backpressure*).
+- **Exercícios:**
+  - **Fácil:** Crie um endpoint WebFlux que emita um fluxo contínuo de cotações ou eventos de liquidação via **Server-Sent Events (SSE)** usando `Flux.interval()` e `MediaType.TEXT_EVENT_STREAM_VALUE`, testando com `WebTestClient`.
+  - **Intermediário:** Implemente uma agregação não bloqueante com `WebClient` combinando 3 chamadas paralelas (`Mono.zip`), aplicando `timeout`, `retryWhen` com backoff e fallback com `onErrorResume`.
+  - **Difícil:** Provoque propositalmente o bloqueio de uma thread do Netty (ex.: chamada JDBC/`Thread.sleep` dentro de um pipeline WebFlux), detecte com **BlockHound** em teste automatizado, corrija e registre em um mini-ADR quando adotaria WebFlux em vez de Spring MVC + Virtual Threads.
+
+### 5.5 Quarkus para Aplicações Modernas, GraalVM Native e Kubernetes Native
+- **Explicação Detalhada:**  
+  No ecossistema Java corporativo moderno, o **Quarkus** ("Supersonic Subatomic Java") destaca-se em microsserviços *cloud-native*, *serverless* e workloads com forte restrição de memória/startup.
+  - **Arquitetura *Build-Time*:** diferente do Spring Boot tradicional que descobre metadados em runtime (embora o Spring AOT aproxime esse modelo), o Quarkus resolve DI (CDI/ArC), bytecode e configurações em **tempo de build**, entregando inicialização ultrarrápida e menor consumo de RSS.
+  - **APIs REST e Segurança:** criação de endpoints com **Jakarta REST (`@Path`, `@GET`, `@POST`) / Quarkus REST** (Jackson) e segurança stateless com **Quarkus Security + SmallRye JWT / OIDC** (`@RolesAllowed`).
+  - **Persistência com Panache:** **Hibernate ORM with Panache** simplifica o JPA em dois estilos (*Active Record* em `PanacheEntity` ou *Repository Pattern* via `PanacheRepository` — prefira Repository para manter desacoplamento de domínio).
+  - **GraalVM Native Image e Kubernetes Native:** compilação AOT para binário nativo (`-Dnative` / Mandrel) com otimização de performance (*startup* em dezenas de ms, menor footprint de memória vs menor *peak throughput* JIT); geração automática de manifests Kubernetes/OpenShift, *health probes* (SmallRye Health), métricas e **DevServices** (sobe PostgreSQL/Kafka/Keycloak automaticamente via containers em dev/test).
+- **Exercícios:**
+  - **Fácil:** Crie uma API REST em **Quarkus** com persistência PostgreSQL usando **Hibernate ORM with Panache** (`PanacheRepository`) e validação Jakarta Validation, rodando localmente com **DevServices**.
+  - **Intermediário:** Proteja os endpoints Quarkus com **SmallRye JWT / Quarkus Security (`@RolesAllowed`)**, gere manifests Kubernetes com a extensão `quarkus-kubernetes` e valide o fluxo com `@QuarkusTest`.
+  - **Difícil:** Compile a aplicação Quarkus como **imagem nativa GraalVM/Mandrel** em container, compare tempo de startup, consumo de RSS e throughput sob carga contra o mesmo serviço em Spring Boot 4.2.0 + JVM 25 (com AOT Cache), registrando os números e trade-offs em um ADR.
+
 ---
 
 # Fase 6: Persistência Corporativa: JDBC, JPA/Hibernate 7, Spring Data, SQL e Transações
 
-### 6.1 Entidades JPA (Jakarta Persistence 3.2), Persistence Context e N+1
+### 6.1 Modelagem Relacional, JPA (Jakarta Persistence 3.2), Jakarta Data, Persistence Context e N+1
 - **Explicação Detalhada:**  
-  O Spring Boot 4.2.0 utiliza **Jakarta EE 11 / Jakarta Persistence 3.2** e a linha **Hibernate ORM 7.x** gerenciada pelo BOM:
-  - **Regra de Ouro:** Todos os relacionamentos (`@ManyToOne`, `@OneToOne`, `@OneToMany`) devem usar `FetchType.LAZY`. Carregue associações explicitamente via `JOIN FETCH`, `@EntityGraph` ou projeções DTO (`record`; veja o módulo 4.5).
-  - **Dirty Checking:** Entidades no estado *Managed* têm suas alterações sincronizadas automaticamente com o banco no *flush* da transação.
-  - **Entidade JPA ≠ DTO (≠ domínio rico):** a `@Entity` é um modelo de **persistência**. Em domínios ricos (módulo 4.4) mapeie-a para o domínio no adaptador; em CRUD simples ela pode ser o modelo — mas **nunca** o contrato da API (módulo 4.5).
+  Antes de mapear classes, domine **como dados relacionais são modelados**:
+  - **Modelagem de bancos relacionais:** modelo conceitual/lógico (**MER/DER**), chaves primárias (*surrogate* UUIDv7/BIGINT vs *natural keys*), chaves estrangeiras (`ON DELETE` explícito), cardinalidades (`1:1`, `1:N`, `N:N` com tabela associativa), **normalização (1FN, 2FN, 3FN)** para eliminar anomalias de atualização vs **desnormalização controlada** para leitura, e como essas decisões impactam performance, locks e manutenção.
+  - **JPA / Hibernate 7 (Jakarta Persistence 3.2):**
+    - **Regra de Ouro:** Todos os relacionamentos (`@ManyToOne`, `@OneToOne`, `@OneToMany`) devem usar `FetchType.LAZY`. Carregue associações explicitamente via `JOIN FETCH`, `@EntityGraph` ou projeções DTO (`record`; veja o módulo 4.5).
+    - **Consultas: JPQL vs Criteria API vs Consultas Nativas:** use **JPQL** quando trabalhar sobre entidades/projeções portáveis; **Specifications/Criteria** para filtros dinâmicos; e **Consultas Nativas** (`nativeQuery = true`, JDBC ou jOOQ) para recursos específicos do banco (*CTEs*, *window functions*, *keyset*, `SKIP LOCKED`) — sempre com parâmetros vinculados (nunca concatenação de strings).
+    - **Dirty Checking:** Entidades no estado *Managed* têm suas alterações sincronizadas automaticamente com o banco no *flush* da transação.
+    - **Entidade JPA ≠ DTO (≠ domínio rico):** a `@Entity` é um modelo de **persistência**. Em domínios ricos (módulo 4.4) mapeie-a para o domínio no adaptador; em CRUD simples ela pode ser o modelo — mas **nunca** o contrato da API (módulo 4.5).
+  - **Jakarta Data (Jakarta EE 11) e evolução da persistência:** especificação padrão para repositórios em Java (`@Repository`, interfaces `CrudRepository`/`BasicRepository`, consultas declarativas com `@Find` e `@Query` em JDQL, paginação por offset `Page<T>` e por cursor `CursoredPage<T>`), suportada por implementações modernas como Hibernate Data Repositories.
 - **Exercícios:**
-  - **Fácil:** Mapeie entidades JPA com `FetchType.LAZY`, métodos auxiliares de sincronização bidirecional e `equals()`/`hashCode()` seguros baseados em chave de negócio/UUID.
-  - **Intermediário:** Provoque o problema **N+1**, comprove-o via estatísticas do Hibernate e elimine-o utilizando `@EntityGraph` e projeções diretas para `record` Java.
+  - **Fácil:** Modele o diagrama **DER (em Mermaid)** normalizado até 3FN para contas, titulares, chaves Pix e lançamentos (explicando uma decisão intencional de desnormalização para saldo/extrato) e mapeie as entidades JPA com `FetchType.LAZY`, sincronização bidirecional e `equals()`/`hashCode()` seguros por UUID/chave de negócio.
+  - **Intermediário:** Provoque o problema **N+1**, comprove-o via estatísticas do Hibernate e elimine-o utilizando `@EntityGraph` e projeções diretas para `record` Java; compare em seguida uma consulta agregada escrita em **JPQL** vs **Consulta Nativa SQL** (e experimente um repositório **Jakarta Data** com `@Find`/`@Query`).
   - **Difícil:** Implemente consultas dinâmicas multi-critério com **JPA Specifications** e paginação de alta performance sem paginação em memória (*HHH90003004*), comparando `Page<T>` vs `Slice<T>` vs *Keyset Pagination (Seek Method)* — inclusive a API de *scroll* do Spring Data (`Window<T>` / `ScrollPosition`).
 
-### 6.2 Transações (`@Transactional`), Isolamento, Locks e Flyway
+### 6.2 Transações (`@Transactional`), Isolamento, Locks, Flyway e Liquibase
 - **Explicação Detalhada:**  
   - **Armadilha de Proxy:** Chamadas internas (`this.metodoTransacional()`) ignoram o proxy AOP do Spring.
   - **Propagação:** `REQUIRED` vs `REQUIRES_NEW` (ideal para auditoria independente de rollback).
@@ -497,9 +571,9 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
   - **Locks:** `@Version` (*Optimistic Locking*) e `@Lock(LockModeType.PESSIMISTIC_WRITE)` (`SELECT ... FOR UPDATE`).
   - **Boas práticas:** transações **curtas**; **nunca** chame HTTP/mensageria síncrona dentro da transação (segura a conexão do pool e amplia a contenção); `readOnly = true` em consultas; efeitos externos **depois do commit** com `@TransactionalEventListener(phase = AFTER_COMMIT)` (ou Outbox, 9.1). O Boot 4.1 permite obter a conexão JDBC de forma *lazy* (`spring.datasource.connection-fetch=lazy`).
   - **Retentativa:** o Spring Framework 7 traz `@Retryable`/`@ConcurrencyLimit` no *core* (habilite com `@EnableResilientMethods`). O *advice* de retry envolve a transação, então **cada tentativa roda em uma transação nova**.
-  - **Migrations:** Uso estrito de **Flyway** com `spring.jpa.hibernate.ddl-auto=validate`.
+  - **Migração e versionamento de banco (Flyway vs Liquibase):** uso estrito de migrations versionadas com `spring.jpa.hibernate.ddl-auto=validate`. **Flyway** prioriza scripts SQL versionados (`V1__...`) e simplicidade; **Liquibase** trabalha com *changelogs* (`YAML`/`XML`/`JSON`/`SQL`), *changesets* com metadados de autor/ID, `preConditions`, contextos/labels e suporte declarativo a *rollbacks* e abstração multi-banco. Saiba integrar ambos ao pipeline de CI/CD.
 - **Exercícios:**
-  - **Fácil:** Configure o **Flyway** com migrations versionadas (`V1__...`, `V2__...`) em PostgreSQL e `ddl-auto=validate`.
+  - **Fácil:** Configure o **Flyway** com migrations versionadas (`V1__...`, `V2__...`) em PostgreSQL e `ddl-auto=validate`; em outro projeto/branch equivalente, reproduza a mesma evolução de schema com **Liquibase** (`db.changelog-master.yaml` + `preConditions` + tag/rollback) e compare os dois fluxos.
   - **Intermediário:** Implemente uma operação financeira onde uma falha dispara rollback na transação principal, mas um serviço de auditoria com `Propagation.REQUIRES_NEW` persiste o log de erro.
   - **Difícil:** Implemente transferência entre contas concorrentes utilizando **Optimistic Locking (`@Version`)** combinado com retentativa automática (`@Retryable` nativo do Spring 7) e compare o throughput sob contenção com **Pessimistic Locking (`FOR UPDATE`)**.
 
@@ -511,11 +585,16 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
   - **SQL moderno:** CTEs, *window functions*, `UPSERT` (`ON CONFLICT`), `FOR UPDATE SKIP LOCKED` e restrições (`UNIQUE`, `CHECK`, FKs) como **última linha de defesa** da integridade (idempotência por chave única!).
   - **Isolamento e MVCC (PostgreSQL):** `READ COMMITTED` x `REPEATABLE READ` (*snapshot isolation*) x `SERIALIZABLE` (SSI; pode abortar com `40001` → *retry*). Anomalias: *lost update* e **write skew**. *Advisory locks* e deadlocks (ordem consistente de aquisição de locks).
   - **Migrações seguras:** `CREATE INDEX CONCURRENTLY`; coluna anulável → *backfill* em lotes → `NOT NULL` (padrão *expand/contract*; veja o módulo 11.3).
-  - **NoSQL (awareness):** **Redis** (estruturas de dados, TTL, locks distribuídos com ressalvas) e **MongoDB** (modelagem de documentos: *embed* vs *reference*; quando joins e consistência pesam contra). *Polyglot persistence* só com justificativa — cada banco é custo operacional.
+  - **Bancos de Dados NoSQL (quando escolher e famílias principais):**
+    - **Redis (Chave-Valor / Em Memória):** estruturas ricas, TTL, cache, rate limiting e locks distribuídos com ressalvas (módulo 9.2).
+    - **MongoDB (Documentos):** modelagem *embed* vs *reference*, flexibilidade de schema e quando joins/transações multi-documento pesam contra.
+    - **Apache Cassandra (Wide-Column Distribuído):** alta disponibilidade e escrita massiva distribuída; **modelagem orientada a consultas** (*partition key* + *clustering columns*, evitando *hot partitions* e *ALLOW FILTERING*) e consistência tunável (`QUORUM`, `LOCAL_QUORUM`).
+    - **Neo4j (Grafos):** nós, relacionamentos com propriedades e linguagem **Cypher**; excelente para travessias profundas (ex.: detecção de **anéis de fraude / laranjas**, análise de risco e recomendações) onde múltiplos `JOIN`s SQL degradam.
+    - *Polyglot persistence* só com justificativa — cada banco extra é custo operacional.
 - **Exercícios:**
   - **Fácil:** Implemente o CRUD de `Conta` com `JdbcClient` (sem JPA), incluindo inserção em *batch*; compare linhas de código, desempenho e riscos com a versão JPA e registre em um mini-ADR quando escolheria cada uma.
-  - **Intermediário:** Dada uma consulta lenta sobre milhões de linhas (gere os dados com `generate_series`), leia o `EXPLAIN (ANALYZE, BUFFERS)`, crie o índice correto (ordem das colunas) e comprove o ganho; mostre um caso em que o índice **não** é usado e explique por quê.
-  - **Difícil:** Reproduza em PostgreSQL (Testcontainers) *lost update* e **write skew** com duas transações concorrentes em `READ COMMITTED`/`REPEATABLE READ`; corrija por (a) `SERIALIZABLE` + retry, (b) lock explícito e (c) restrição/constraint, comparando custo e garantias.
+  - **Intermediário:** Dada uma consulta lenta sobre milhões de linhas (gere os dados com `generate_series`), leia o `EXPLAIN (ANALYZE, BUFFERS)`, crie o índice correto (ordem das colunas) e comprove o ganho; mostre um caso em que o índice **não** é usado e explique por quê. Além disso, implemente um repositório de documentos em **MongoDB** (modelando *embed* vs *reference*) **e** uma consulta em **Neo4j (Cypher)** detectando contas conectadas em anel de fraude via Testcontainers.
+  - **Difícil:** Reproduza em PostgreSQL (Testcontainers) *lost update* e **write skew** com duas transações concorrentes em `READ COMMITTED`/`REPEATABLE READ`; corrija por (a) `SERIALIZABLE` + retry, (b) lock explícito e (c) restrição/constraint, comparando custo e garantias. Em complemento, modele e consulte no **Apache Cassandra** (via Testcontainers) uma tabela de auditoria/eventos orientada à consulta (*partition key* + *clustering key*) com consistência `LOCAL_QUORUM`, justificando por que o modelo relacional sofreria gargalo nesse volume de escrita.
 
 ---
 
@@ -535,13 +614,14 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
   - **Intermediário:** Evolua a API de `v1` para `v2` (com uma *breaking change* controlada) usando o versionamento nativo do Spring 7; teste as duas versões e publique o OpenAPI.
   - **Difícil:** Implemente `ETag`/`If-Match` para atualização concorrente, paginação por cursor, *rate limiting* por cliente (ex.: Bucket4j + Redis, respondendo `429` com `Retry-After`) e **validação do contrato OpenAPI no CI**.
 
-### 7.2 HTTP Interface Clients, RestClient e Tratamento de Erros (RFC 9457)
+### 7.2 HTTP Interface Clients, RestClient, gRPC e Tratamento de Erros (RFC 9457)
 - **Explicação Detalhada:**  
   No Spring Framework 7.1 / Spring Boot 4.2.0, o legado `RestTemplate` está **depreciado na documentação desde o 7.0**, recebe `@Deprecated` formal no Spring Framework 7.1 e será removido no 8.0. Use o fluente **`RestClient`** (starter `spring-boot-starter-restclient`) e as interfaces declarativas **`@HttpExchange`**, registradas com **`@ImportHttpServices`**. Timeouts e *cookie handling* são configurados via `spring.http.clients.*`, e o Boot 4.1 adiciona mitigação de **SSRF** (`InetAddressFilter`) para clientes HTTP. Todas as respostas de erro devem seguir o padrão **RFC 9457 (`ProblemDetail`)** — as que você emite e as que você **traduz** ao consumir terceiros (ACL).
+  - **Comunicação síncrona de alta performance com gRPC:** quando usar **gRPC** (contratos binários em **Protocol Buffers / `.proto`**, HTTP/2 multiplexado, *streaming* bidirecional, ideal para comunicação interna serviço-a-serviço de baixa latência) vs **REST/JSON** (borda pública, cache HTTP, interoperabilidade ampla), aproveitando a auto-configuração oficial de gRPC do Spring Boot 4.1+.
 - **Exercícios:**
   - **Fácil:** Crie um `@RestControllerAdvice` que mapeie exceções de domínio e erros de validação (`MethodArgumentNotValidException`) para **RFC 9457 (`ProblemDetail`)**, com `type`, `title`, `status`, `detail`, `instance` e uma extensão `errorCode` estável.
   - **Intermediário:** Consuma uma API externa utilizando clientes HTTP declarativos (`@HttpExchange` + `RestClient`, registrados com `@ImportHttpServices`) com interceptores de log, propagação de headers e tratamento de status HTTP 4xx/5xx; configure os timeouts em `spring.http.clients.*` e ative a mitigação de SSRF do Boot 4.1 para bloquear destinos internos (consulte a documentação para a configuração do `InetAddressFilter`).
-  - **Difícil:** Implemente um filtro/interceptor de **Idempotência** baseado no cabeçalho `Idempotency-Key` apoiado por Redis (com lock atômico para requisições simultâneas e cache da resposta HTTP original).
+  - **Difícil:** Implemente um filtro/interceptor de **Idempotência** baseado no cabeçalho `Idempotency-Key` apoiado por Redis (com lock atômico para requisições simultâneas e cache da resposta HTTP original); em paralelo, exponha e consuma um serviço interno simples em **gRPC** (`.proto` + servidor/cliente Spring Boot) comparando payload e latência com a versão REST.
 
 ### 7.3 Spring Security 7.2, Filter Chain, JWT, OAuth2 Resource Server e Segurança Aplicada
 - **Explicação Detalhada:**  
@@ -558,14 +638,15 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
 
 # Fase 8: Testes Automatizados, Spring Modulith, ArchUnit e Estratégia de Testes
 
-### 8.1 JUnit 6, Mockito, Testcontainers e Spring Modulith
+### 8.1 JUnit 6, AssertJ, Mockito, Testcontainers (Spring & Quarkus) e Spring Modulith
 - **Explicação Detalhada:**  
-  - **Stack de testes do Spring Boot 4:** **JUnit 6**, Mockito e AssertJ; `@MockBean`/`@SpyBean` foram substituídos por **`@MockitoBean`/`@MockitoSpyBean`**; o **`RestTestClient`** substitui o `TestRestTemplate`; os *test starters* são modulares (ex.: `spring-boot-starter-webmvc-test`).
-  - **Testcontainers (`@ServiceConnection`):** Execução de testes de integração contra instâncias reais de PostgreSQL, Kafka e Redis em Docker. O Testcontainers 2.x mudou nomes de módulos e pacotes — consulte o guia de migração.
-  - **Spring Modulith (2.1, alinhado ao Boot 4.1):** Permite estruturar monolitos modulares com fronteiras verificáveis, comunicação interna por **eventos transacionais** (`@ApplicationModuleListener`), *Event Publication Registry* (persiste os eventos e reprocessa os não concluídos — um *outbox* embutido) e testes de módulo isolados (`@ApplicationModuleTest`).
+  - **Stack de testes do Spring Boot 4:** **JUnit 6** (Jupiter), **Mockito** e **AssertJ** (assertions fluentes expressivas: `assertThat`, `extracting`, `assertThatThrownBy`, `SoftAssertions` para múltiplos erros em um único teste); `@MockBean`/`@SpyBean` foram substituídos por **`@MockitoBean`/`@MockitoSpyBean`**; o **`RestTestClient`** substitui o `TestRestTemplate`; os *test starters* são modulares (ex.: `spring-boot-starter-webmvc-test`).
+  - **Test Data-Driven Approach:** `@ParameterizedTest` (`@CsvSource`, `@MethodSource`, `@ArgumentsSource`) combinados com *Test Data Builders* / *Object Mother* para separar massa de dados da lógica de asserção.
+  - **Testcontainers (`@ServiceConnection`) e Quarkus Integration Tests:** execução de testes de integração contra instâncias reais de PostgreSQL, Kafka e Redis em Docker (o Testcontainers 2.x mudou nomes de módulos e pacotes — consulte o guia de migração). No **Quarkus**, pratique **`@QuarkusTest`** + **DevServices** (provisionamento automático de containers) + **RestAssured** para validar endpoints e persistência reais.
+  - **Spring Modulith (2.1/2.2, alinhado ao Boot 4.x):** Permite estruturar monolitos modulares com fronteiras verificáveis, comunicação interna por **eventos transacionais** (`@ApplicationModuleListener`), *Event Publication Registry* (persiste os eventos e reprocessa os não concluídos — um *outbox* embutido) e testes de módulo isolados (`@ApplicationModuleTest`).
 - **Exercícios:**
-  - **Fácil:** Escreva testes unitários parametrizados (`@ParameterizedTest`, `@CsvSource`) com JUnit 6 e Mockito validando regras de domínio puras.
-  - **Intermediário:** Crie um teste de integração `@SpringBootTest` utilizando **Testcontainers** (`PostgreSQLContainer` com `@ServiceConnection`) e o **`RestTestClient`**, validando toda a camada REST até o banco real.
+  - **Fácil:** Escreva testes unitários *data-driven* (`@ParameterizedTest`, `@CsvSource`/`@MethodSource`) com JUnit 6, **AssertJ** (`extracting`, `assertThatThrownBy`, `SoftAssertions`) e Mockito validando regras de domínio puras.
+  - **Intermediário:** Crie um teste de integração `@SpringBootTest` utilizando **Testcontainers** (`PostgreSQLContainer` com `@ServiceConnection`) e o **`RestTestClient`**, validando toda a camada REST até o banco real; no serviço **Quarkus** (módulo 5.5), escreva um equivalente com **`@QuarkusTest` + DevServices + RestAssured**.
   - **Difícil:** Estruture uma aplicação utilizando **Spring Modulith** com dois módulos desacoplados (`pagamentos` e `notificacoes`) comunicando-se via eventos de aplicação, e valide o isolamento e o fluxo assíncrono usando `@ApplicationModuleTest` e `Scenario`.
 
 ### 8.2 Testes de Arquitetura com ArchUnit (Fitness Functions)
@@ -582,12 +663,12 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
   - **Pirâmide/Troféu:** muitos testes de unidade rápidos (domínio puro, sem Spring), uma camada robusta de integração (fatias `@WebMvcTest`, `@DataJpaTest` e Testcontainers) e poucos *end-to-end*. Teste **comportamento**, não implementação (cuidado com *mocks* em excesso — prefira *fakes* in-memory para as portas).
   - **TDD/BDD:** o ciclo vermelho-verde-refatora como ferramenta de design; *Test Data Builders*/*Object Mother* para dados legíveis.
   - **Testes de contrato:** *consumer-driven contracts* (Spring Cloud Contract ou Pact) evitam o "integrei e quebrou em produção" entre serviços e eventos.
-  - **Testes de mutação (PIT):** medem se os testes **detectam** defeitos — a cobertura de linha não mede isso. Essenciais para validar código gerado por IA (módulo 13.2).
+  - **Testes de mutação (PIT) e Análise Estática contínua (SonarQube/SonarCloud, SpotBugs, PMD):** o PIT mede se os testes **detectam** defeitos — cobertura de linha não mede isso; já o **Sonar** consolida métricas de qualidade (*code smells*, complexidade cognitiva, duplicação, *security hotspots*) em *Quality Gates* no CI. Essenciais para validar código gerado por IA (módulo 13.2).
   - **Performance e resiliência:** carga com Gatling/k6 usando **SLOs** como critério de aprovação, microbenchmarks com JMH e falhas injetadas (Toxiproxy via Testcontainers).
   - **Testes instáveis (*flaky*):** causas comuns são tempo real (use `Clock`), ordem de execução, estado compartilhado e `Thread.sleep` (use Awaitility).
 - **Exercícios:**
   - **Fácil:** Cubra uma regra de domínio com testes de unidade puros (sem Spring) via **TDD** — escreva o teste antes — usando *Test Data Builders*.
-  - **Intermediário:** Adicione testes de contrato (*consumer-driven*) entre dois serviços/módulos e rode **PIT** no domínio, exigindo um *mutation score* mínimo no CI.
+  - **Intermediário:** Adicione testes de contrato (*consumer-driven*) entre dois serviços/módulos, rode **PIT** no domínio exigindo *mutation score* mínimo no CI e execute análise estática completa (**SonarQube** local via Docker + **PMD** + **SpotBugs**), zerando *bugs* e *code smells* de alta severidade para aprovar o *Quality Gate*.
   - **Difícil:** Escreva um teste de carga (Gatling/k6) com critérios de SLO (ex.: p95 < X ms, erros < Y%) contra a aplicação subida via Testcontainers/Compose e injete latência/queda do banco com Toxiproxy, comprovando degradação controlada.
 
 ---
@@ -617,17 +698,29 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
   - **Intermediário:** Proteja um cliente HTTP `RestClient` contra instabilidades de terceiros usando **Circuit Breaker** e **Retry** (Resilience4j ou `@Retryable` nativo) com fallback determinístico.
   - **Difícil:** Combine **Bulkhead** (ou `@ConcurrencyLimit`), **TimeLimiter** e **Circuit Breaker** para blindar um endpoint crítico contra degradação de latência externa, comprovando as transições de estado (`CLOSED` -> `OPEN` -> `HALF_OPEN`) em testes automatizados.
 
-### 9.3 Sagas, CQRS e Consistência Eventual
+### 9.3 Sagas, CQRS, Event Sourcing e Consistência Eventual
 - **Explicação Detalhada:**  
   Em sistemas distribuídos não existe transação ACID global barata: aceitamos **consistência eventual** e projetamos **compensações**.
   - **Saga:** sequência de transações locais com **compensação** em caso de falha. *Orquestrada* (um coordenador/máquina de estados persistida — mais fácil de raciocinar e monitorar) vs *coreografada* (reação a eventos — menos acoplamento direto, mais difícil de enxergar o fluxo). Requisitos: **idempotência** em todo passo, *timeouts*, estado persistido e compensações que também podem falhar.
   - **2PC/XA vs Saga:** o 2PC dá consistência imediata ao custo de acoplamento e travas; a Saga troca isso por complexidade de compensação.
-  - **CQRS:** separar o modelo de escrita (agregados) do de leitura (projeções otimizadas), sincronizados por eventos — ganha escala de leitura, paga com consistência eventual e mais peças móveis. *Event Sourcing* (estado como sequência de eventos) é um passo além: conheça os trade-offs (auditoria e *replay* vs complexidade e evolução de schema).
+  - **CQRS e Event Sourcing:** **CQRS** separa o modelo de escrita (agregados) do de leitura (projeções otimizadas), sincronizados por eventos — ganha escala de leitura, paga com consistência eventual e mais peças móveis. **Event Sourcing** persiste o estado do agregado como uma **sequência imutável de eventos (*Event Store*)** em vez de apenas o estado atual; permite auditoria completa e *replay* temporal, mas exige lidar com **Snapshots** (para agregados longos), **controle de concorrência otimista por versão do stream**, **upcasting/versionamento de eventos** e projeções assíncronas (CQRS). Aplique apenas onde trilha de auditoria ou reconstrução histórica realmente justificam o custo (ex.: ledger contábil).
   - **Workflow engines (awareness):** Temporal/Camunda quando a orquestração fica complexa demais para código artesanal.
 - **Exercícios:**
   - **Fácil:** Modele (em Mermaid) a máquina de estados de uma **Saga orquestrada** de *transferência entre contas* (débito → crédito → confirmação) com todas as compensações e *timeouts*.
   - **Intermediário:** Implemente a saga com **Outbox** + Kafka, passos idempotentes e compensação automática; teste a falha no meio do fluxo com Testcontainers.
-  - **Difícil:** Construa uma **projeção CQRS** (*read model* de extrato) alimentada por eventos, com *replay* completo a partir do zero e uma métrica de *lag* da projeção.
+  - **Difícil:** Construa um agregado `ContaLedger` com **Event Sourcing** (*Event Store* em PostgreSQL com verificação de versão esperada + **Snapshot** a cada N eventos) alimentando uma **projeção CQRS** (*read model* de extrato), com *replay* completo a partir do zero e uma métrica de *lag* da projeção.
+
+### 9.4 RabbitMQ e Mensageria AMQP (Comparativo com Apache Kafka)
+- **Explicação Detalhada:**  
+  Nem todo problema assíncrono pede um log distribuído como o Kafka; em filas de trabalho tradicionais e roteamento complexo, o **RabbitMQ (AMQP 0-9-1)** brilha.
+  - **Modelo AMQP:** Produtor envia para uma **Exchange** (`direct`, `topic`, `fanout`, `headers`), que roteia mensagens por *routing key* / *bindings* para **Queues** consumidas por trabalhadores.
+  - **Confiabilidade:** *Publisher Confirms*, mensagens duráveis, **Ack / Nack / Reject** explícitos no consumidor, *prefetch count* (backpressure por consumidor) e **Dead Letter Exchanges (DLX) / DLQ** para mensagens com falha ou expiradas (TTL).
+  - **Spring AMQP (`spring-boot-starter-amqp`):** `RabbitTemplate`, `@RabbitListener`, conversor JSON e políticas de retry/requeue.
+  - **Kafka vs RabbitMQ:** *log particionado imutável com replay e ordenação por partição* (Kafka) vs *broker de fila inteligente com remoção após Ack e roteamento flexível por Exchange* (RabbitMQ).
+- **Exercícios:**
+  - **Fácil:** Suba um RabbitMQ via Testcontainers/Compose e configure com Spring AMQP uma `TopicExchange` roteando eventos `pagamento.aprovado` e `pagamento.recusado` para filas distintas com `@RabbitListener`.
+  - **Intermediário:** Configure **Dead Letter Exchange (DLX)** + fila de retry com TTL (*backoff*) para reprocessar falhas transitórias e enviar mensagens envenenadas para uma DLQ definitiva, testando com *manual ack/nack*.
+  - **Difícil:** Implemente o mesmo fluxo de processamento assíncrono em **Kafka** e em **RabbitMQ**, meça comportamento sob falha de consumidor lento (*prefetch* vs *consumer lag*) e registre em um **ADR** quando escolher cada broker.
 
 ---
 
@@ -660,39 +753,44 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
 
 # Fase 11: Entrega e Plataforma — Docker, Kubernetes, CI/CD e Cloud
 
-### 11.1 Containers para Java: Imagens Enxutas, Seguras e Rápidas
+### 11.1 Containers para Java (Docker & Podman): Imagens Enxutas, Seguras e Rápidas
 - **Explicação Detalhada:**  
   - **Construção da imagem:** Cloud Native Buildpacks (`spring-boot:build-image` / `bootBuildImage`), **Jib** (sem Docker daemon) ou Dockerfile *multi-stage*; imagens base enxutas (JRE, *distroless*), **usuário não-root**, *tags* imutáveis (digest) e `.dockerignore`.
+  - **Podman e alternativas ao Docker:** entenda o **Podman** (*daemonless*, containers *rootless* por padrão, compatível com CLI e imagens OCI do Docker, suporte nativo a pods com `podman play kube`) e runtimes OCI (*containerd*, Buildah).
   - **JVM no container:** `-XX:MaxRAMPercentage`, número de CPUs visíveis, *Metaspace*/stacks fora do Heap; meça o *RSS* real. O **AOT Cache do Java 25** deve ser gerado no *build* da imagem (treino com `-Dspring.context.exit=onRefresh`) para reduzir o *startup*; **GraalVM native image** é uma opção com *trade-offs* (build lento, *hints* de reflexão/AOT, menor *peak throughput*).
-  - **Desenvolvimento local:** Docker Compose com `spring-boot-docker-compose` e/ou Testcontainers (`@ServiceConnection`).
+  - **Desenvolvimento local:** Docker Compose / Podman Compose com `spring-boot-docker-compose` e/ou Testcontainers (`@ServiceConnection`).
   - **Segurança da imagem:** varredura (Trivy/Grype), SBOM e **nenhum segredo** dentro da imagem.
 - **Exercícios:**
-  - **Fácil:** Gere a imagem com Buildpacks e com um Dockerfile *multi-stage*; compare tamanho, tempo de build e usuário de execução (não-root).
+  - **Fácil:** Gere a imagem com Buildpacks e com um Dockerfile *multi-stage*; compare tamanho, tempo de build e usuário de execução (não-root), e execute a mesma imagem OCI via **Podman** em modo *rootless*.
   - **Intermediário:** Gere o **AOT Cache** no build da imagem e meça *startup* e RSS com/sem cache e com `-XX:+UseCompactObjectHeaders`; registre os números.
   - **Difícil:** Compare **JVM (com AOT Cache) vs GraalVM native** em *startup*, memória, *throughput* sob carga e tempo de build; conclua com um ADR indicando qual usar em um serviço de pagamentos e por quê.
 
 ### 11.2 Kubernetes para Desenvolvedores Sênior
 - **Explicação Detalhada:**  
-  - **Objetos essenciais:** `Deployment`, `Service`, `Ingress`/Gateway, `ConfigMap`, `Secret`, `HPA`, `PodDisruptionBudget` e `NetworkPolicy`.
+  - **Objetos essenciais:** **Pods** (menor unidade de deploy), **ReplicaSets** (mantêm N réplicas saudáveis), `Deployment`, `Service`, `Ingress`/Gateway, `ConfigMap`, `Secret`, `HPA`, `PodDisruptionBudget` e `NetworkPolicy`.
   - **Probes alinhadas ao Actuator:** *startup*, *liveness* e *readiness* (grupos de saúde do Actuator). O *readiness* **não** deve depender de dependências externas instáveis a ponto de derrubar o serviço inteiro em cascata.
   - **Recursos:** `requests`/`limits` coerentes com `MaxRAMPercentage`; entenda *CPU throttling* e `OOMKilled`.
   - **Ciclo de vida:** *graceful shutdown* (`server.shutdown=graceful`, `spring.lifecycle.timeout-per-shutdown-phase`), `preStop` e `terminationGracePeriodSeconds` → deploy sem erro para o usuário.
-  - **Configuração e segredos:** externalizados (12-Factor), `spring.config.import` (ex.: `configtree:` para Secrets montados), jamais na imagem. **Spring Cloud** (Gateway/Config) vs recursos nativos do Kubernetes: escolha de forma consciente.
+  - **Configuração, segredos e colaboração com DevOps/Cloud:** configurações externalizadas (12-Factor), `spring.config.import` (ex.: `configtree:` para Secrets montados), jamais na imagem; organização em `Namespaces`, `ServiceAccount` / noções de **RBAC**, diagnóstico via `kubectl` (`describe`, `logs`, `exec`, `port-forward`, `top pods`) e **Helm/Kustomize** (*awareness*) para conversar de igual para igual com times de plataforma. **Spring Cloud** (Gateway/Config) vs recursos nativos do Kubernetes: escolha de forma consciente.
 - **Exercícios:**
-  - **Fácil:** Suba a aplicação em um cluster local (kind/minikube) com `Deployment`, `Service`, `ConfigMap`/`Secret` e probes; faça o pod falhar de propósito e observe o comportamento.
+  - **Fácil:** Suba a aplicação em um cluster local (kind/minikube) com `Deployment` (inspecionando o `ReplicaSet` e os `Pods` criados), `Service`, `ConfigMap`/`Secret` e probes; faça o pod falhar de propósito e observe o comportamento.
   - **Intermediário:** Configure `requests`/`limits`, HPA e *graceful shutdown*; execute um *rolling update* sob carga (k6/Gatling) e prove **zero erros** durante o deploy.
   - **Difícil:** Provoque `OOMKilled` e *CPU throttling* de propósito, diagnostique com métricas/JFR e ajuste a JVM e os limites; documente o resultado como *runbook*.
 
-### 11.3 CI/CD, Estratégias de Release e Nuvem
+### 11.3 CI/CD (GitHub Actions & Jenkins), Estratégias de Release e Nuvem (AWS)
 - **Explicação Detalhada:**  
-  - **Pipeline:** compilar → testes de unidade → integração (Testcontainers) → análise estática/qualidade → SCA/SBOM → imagem → *scan* → deploy automatizado → *smoke tests* → promoção. Pipeline como código (GitHub Actions/GitLab CI/Jenkins), cache de dependências e execução paralela.
+  - **Pipeline:** compilar → testes de unidade → integração (Testcontainers) → análise estática/qualidade (Sonar/SpotBugs/PMD) → SCA/SBOM → imagem → *scan* → deploy automatizado → *smoke tests* → promoção. Pipeline como código com **GitHub Actions** e **Jenkins** (*Declarative Pipeline* em `Jenkinsfile`, agentes/containers, cache de dependências e execução paralela).
   - **Entrega:** *trunk-based development*, ***feature flags*** (separam *deploy* de *release*), estratégias **rolling / blue-green / canary** e *rollback* rápido; **GitOps** (Argo CD/Flux) e IaC (Terraform) como *awareness*.
-  - **Banco sem downtime:** migrações **expand → migrate → contract**, compatíveis com duas versões da aplicação rodando ao mesmo tempo (Flyway + `CREATE INDEX CONCURRENTLY`).
-  - **Nuvem:** domine bem **um** provedor (a AWS aparece com frequência nas vagas: IAM, RDS/Aurora, S3, SQS/SNS, EKS, Secrets Manager; Azure e GCP têm equivalentes) e os conceitos transversais: regiões/AZs, custo (FinOps) e identidade com menor privilégio.
+  - **Banco sem downtime:** migrações **expand → migrate → contract**, compatíveis com duas versões da aplicação rodando ao mesmo tempo (Flyway/Liquibase + `CREATE INDEX CONCURRENTLY`).
+  - **AWS para desenvolvedores Java:** domine os serviços mais cobrados e os conceitos transversais (regiões/AZs, IAM com menor privilégio, FinOps):
+    - **Armazenamento:** **Amazon S3** (SDK v2, *presigned URLs*, versionamento e ciclo de vida para comprovantes/extratos).
+    - **Serverless:** **AWS Lambda** para workloads event-driven em Java (mitigando *cold start* com **AWS Lambda SnapStart**, GraalVM native ou Spring Cloud Function).
+    - **NoSQL gerenciado:** **Amazon DynamoDB** (chave de partição/ordenação, GSIs, TTL, SDK v2 / *Enhanced Client* para sessões, idempotência e catálogos de baixa latência).
+    - **Mensageria/Dados/Orquestração:** SQS/SNS, RDS/Aurora, EKS e Secrets Manager (equivalentes existem em Azure e GCP).
 - **Exercícios:**
-  - **Fácil:** Monte um pipeline de CI que compile, teste (incluindo Testcontainers), rode análise estática e publique relatórios de cobertura e SBOM.
-  - **Intermediário:** Estenda o pipeline para construir/publicar a imagem e fazer deploy automático no cluster local, com *smoke test* e *rollback* automático em caso de falha.
-  - **Difícil:** Implemente uma mudança de schema **sem downtime** (ex.: renomear uma coluna) em três *releases* (expand/migrate/contract) com *feature flag*, provando por teste que as versões N e N+1 convivem.
+  - **Fácil:** Monte um pipeline de CI em **GitHub Actions** (e rascunhe o equivalente em **`Jenkinsfile` declarativo**) que compile, teste (incluindo Testcontainers), rode análise estática e publique relatórios de cobertura e SBOM.
+  - **Intermediário:** Integre uma aplicação Java (usando **LocalStack** via Testcontainers para simular AWS localmente) gravando comprovantes no **S3** e registrando chaves de idempotência/metadados no **DynamoDB** via AWS SDK v2; estenda o pipeline para construir a imagem e fazer deploy no cluster local com *smoke test*.
+  - **Difícil:** Implemente uma mudança de schema **sem downtime** (ex.: renomear uma coluna) em três *releases* (expand/migrate/contract) com *feature flag*, provando por teste que as versões N e N+1 convivem; em complemento, empacote uma função **AWS Lambda** em Java (simulando evento S3/SQS) medindo *cold start* e registrando em um ADR quando escolheria Lambda vs EKS/container contínuo.
 
 ---
 
@@ -703,8 +801,9 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
 ### 12.1 Fundamentos de System Design: Requisitos, Escala, Consistência e Trade-offs
 - **Explicação Detalhada:**  
   *System Design* é transformar requisitos vagos em uma arquitetura defensável, deixando os **trade-offs** explícitos.
+  - **Software Architecture vs Software Design:** *Architecture* trata das decisões estruturais de alto custo de mudança (limites entre sistemas, comunicação síncrona/assíncrona, consistência, particionamento e infraestrutura); *Design* trata da organização interna de módulos, classes, padrões e contratos. Ambas retroalimentam a evolução e manutenção.
   - **Método:** (1) requisitos funcionais e **não-funcionais** (latência, disponibilidade, consistência, durabilidade, custo, conformidade); (2) estimativas de capacidade (*back-of-the-envelope*: RPS, armazenamento, banda); (3) API e modelo de dados; (4) desenho em alto nível; (5) gargalos, falhas e evolução.
-  - **Conceitos:** latência vs *throughput*; percentis (p95/p99); disponibilidade ("noves") e SLAs; **CAP** e **PACELC**; modelos de consistência (forte, eventual, *read-your-writes*); replicação (líder/seguidor); **particionamento/sharding** (por chave; *hot partitions*) e *consistent hashing*; *load balancing*; **cache** em camadas (cliente, CDN, aplicação, banco) com invalidação; **filas** e *backpressure*; *rate limiting*; **idempotência**; *multi-tenancy*.
+  - **Conceitos:** **escalabilidade vertical vs horizontal** (*stateless* services); latência vs *throughput*; percentis (p95/p99); disponibilidade ("noves") e SLAs; **CAP** e **PACELC**; modelos de consistência (forte, eventual, *read-your-writes*); replicação (líder/seguidor, multi-líder, *leaderless*/quorum); **particionamento/sharding** (por chave; *hot partitions*) e *consistent hashing*; **Load Balancers** (L4 vs L7, *round-robin*, *least connections*, *health checks*); **cache** em camadas (cliente, CDN, aplicação, banco) comparando **Redis** (estruturas ricas, persistência, Pub/Sub/Streams) vs **Memcached** (chave-valor simples multithread em memória) e estratégias de invalidação; **filas** e *backpressure*; *rate limiting*; **idempotência**; *multi-tenancy*.
   - **Falhas são a regra:** *timeouts* em tudo, *retries* com *backoff* + *jitter*, *circuit breaker*, *bulkheads*, degradação graciosa e *load shedding*.
 - **Exercícios:**
   - **Fácil:** Faça a estimativa de capacidade de um sistema de **extrato bancário** (10 milhões de clientes; picos de 5 mil RPS): armazenamento, RPS por componente e tamanho de cache, justificando cada premissa.
@@ -714,7 +813,8 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
 ### 12.2 Estilos Arquiteturais, Evolução e Decisões Registradas (ADR)
 - **Explicação Detalhada:**  
   - **Monólito modular vs microsserviços vs orientado a eventos:** microsserviços resolvem problemas **organizacionais e de escala independente** — e custam em consistência, observabilidade, deploy e latência. Comece por um **monólito modular** (Spring Modulith) e extraia serviços quando houver razão mensurável (ciclo de deploy, escala ou equipe distintos). O *distributed monolith* é o pior dos mundos.
-  - **Estratégias de evolução:** *Strangler Fig*, *Anti-Corruption Layer*, *branch by abstraction* e **migração incremental** (a trilha de COBOL, no final deste arquivo, aplica isso ao mainframe).
+  - **Acoplamento e refatoração arquitetural:** distinga **acoplamento aferente ($C_a$) vs eferente ($C_e$)**, acoplamento temporal (chamadas síncronas em cadeia), compartilhamento de banco entre serviços e dependências cíclicas; use métricas de instabilidade e testes ArchUnit para identificar módulos problemáticos e refatorar progressivamente (extrair interface/ACL, *Branch by Abstraction*, *Strangler Fig*) aumentando modularidade e manutenibilidade.
+  - **Estratégias de evolução:** *Strangler Fig*, *Anti-Corruption Layer*, *branch by abstraction* e **migração incremental** (a trilha de COBOL, em arquivo separado, aplica isso ao mainframe).
   - **Documentação de arquitetura:** **ADR** (*Architecture Decision Record*: contexto, decisão, alternativas, consequências), **modelo C4** (Contexto, Contêineres, Componentes), diagramas como código (Mermaid/PlantUML/Structurizr) e *design docs*/RFCs para mudanças grandes.
   - **Fitness functions:** regras arquiteturais executáveis (ArchUnit, testes de contrato, orçamento de latência) rodando no CI.
 - **Exercícios:**
@@ -722,14 +822,15 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
   - **Intermediário:** Desenhe o **C4 (níveis 1–3)** do Capstone em Mermaid/Structurizr e mantenha-o versionado no repositório.
   - **Difícil:** Planeje a **extração de um módulo** do monólito modular para um serviço independente (dependências, contrato com DTOs/eventos, migração de dados, *strangler*, plano de rollback e riscos), apresentado como *design doc* (RFC).
 
-### 12.3 Estudos de Caso de System Design (Domínio Financeiro)
+### 12.3 Estudos de Caso de System Design (Domínio Financeiro e Alta Escala)
 - **Explicação Detalhada:**  
-  Pratique o método do módulo 12.1 em problemas reais do domínio. Para cada caso, entregue: requisitos, estimativas, API, modelo de dados, diagrama C4, modos de falha e *trade-offs*.
-  - **Casos:** **Notificações** (filas, prioridade, deduplicação), **Pix/transferências** (idempotência, ordenação, saldo consistente), **Autorizador de cartões** (latência p99 baixa e alta disponibilidade), **Extrato** (CQRS e cache), **Motor antifraude em tempo real** (streaming + regras) e **Rate limiter distribuído**.
+  Pratique o método do módulo 12.1 em problemas reais. Para cada caso, entregue: requisitos, estimativas, API, modelo de dados, diagrama C4, modos de falha e *trade-offs*.
+  - **Casos financeiros:** **Notificações** (filas, prioridade, deduplicação), **Pix/transferências** (idempotência, ordenação, saldo consistente), **Autorizador de cartões** (latência p99 baixa e alta disponibilidade), **Extrato** (CQRS e cache), **Motor antifraude em tempo real** (streaming + regras) e **Rate limiter distribuído**.
+  - **Casos clássicos de mercado em alta escala:** **Sistema de reservas de alta escala** (assentos/ingressos/quartos com alta contenção, bloqueios temporários com TTL, prevenção de *overbooking*), **Design de feeds de redes sociais** (*fan-out on write* vs *fan-out on read*, celebridades/*hot keys*, cache de timeline) e **Arquitetura de plataforma de e-commerce** (catálogo, busca, carrinho, reserva de estoque, checkout com idempotência e Saga de pagamento).
 - **Exercícios:**
   - **Fácil:** Projete um **serviço de notificações** (e-mail/SMS/push) com filas, retries com backoff, deduplicação e prioridade; descreva os modos de falha e as métricas.
-  - **Intermediário:** Projete **Pix/transferências** de ponta a ponta (API → saga → Kafka → extrato), explicando o que precisa ser consistência forte e o que pode ser eventual.
-  - **Difícil:** Projete um **autorizador de cartões** com p99 < 100 ms e 99,99% de disponibilidade: multi-AZ, particionamento por cartão, *fallback* quando o *core* está indisponível (*stand-in processing*) e plano de testes de carga e caos.
+  - **Intermediário:** Projete **Pix/transferências** de ponta a ponta (API → saga → Kafka → extrato) **e** escolha um dos clássicos de alta escala (**Sistema de Reservas** ou **Feed de Rede Social**), explicando o que exige consistência forte (ex.: evitar *double-booking*) vs o que tolera consistência eventual.
+  - **Difícil:** Projete um **autorizador de cartões** com p99 < 100 ms e 99,99% de disponibilidade (multi-AZ, particionamento por cartão, *stand-in processing* e testes de caos) **e** uma **arquitetura de e-commerce** distribuída integrando catálogo, estoque, checkout idempotente e Saga de pagamento.
 
 ### 12.4 Prática de Sênior: Code Review, Mentoria, Comunicação e Ownership
 - **Explicação Detalhada:**  
@@ -744,19 +845,20 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
 
 ---
 
-# Fase 13: IA no Backend (Spring AI 2.1, RAG, MCP) e Engenharia Assistida por IA
+# Fase 13: IA no Backend (Spring AI 2.1, LangChain4j, RAG, Agents, MCP) e Engenharia Assistida por IA
 
-### 13.1 Spring AI 2.1: LLMs, Saída Estruturada, Tool Calling e RAG
+### 13.1 Fundamentos de IA Generativa no Java, Spring AI 2.1, RAG Avançado e MCP Servidor
 - **Explicação Detalhada:**  
-  O **Spring AI 2.1.x** é a linha compatível com Spring Boot 4.2.x e Spring Framework 7.1, conforme a matriz oficial de gerações (a linha 2.1.0 foi publicada em novembro de 2026). Ela oferece APIs portáveis para modelos de chat, *embeddings*, *vector stores*, saída estruturada, *tool/function calling*, memória de conversa e RAG, com starters, auto-configuração e observabilidade via Micrometer. O **MCP (Model Context Protocol)** passou a fazer parte do núcleo, com anotações como `@McpTool`, `@McpResource` e `@McpPrompt`.
+  - **IA Preditiva vs IA Generativa e Arquitetura de Aplicações de IA:** IA preditiva classifica/prevê valores numéricos (score de fraude/crédito com modelos supervisionados); **IA generativa** (LLMs) gera texto, código e decisões estruturadas a partir de contexto. Você não precisa virar cientista de dados para construir sistemas de IA corporativos: numa **arquitetura típica de IA em produção**, o backend Java atua como o **núcleo orquestrador** (*API/Gateway → Guardrails de entrada → Orquestrador/Agente → Memória + Vector Store (RAG) + Tools/MCP de Domínio → Provedor LLM → Validação de saída + Observabilidade/Evals*).
+  - **Spring AI 2.1.x:** linha compatível com Spring Boot 4.2.x e Spring Framework 7.1 (2.1.0 GA em nov/2026). APIs portáveis para modelos de chat, *embeddings*, *vector stores*, saída estruturada, *tool/function calling*, memória de conversa e RAG, com starters, auto-configuração e observabilidade via Micrometer. O **MCP (Model Context Protocol)** passou a fazer parte do núcleo, com anotações como `@McpTool`, `@McpResource` e `@McpPrompt`.
   - **`ChatClient` e *Advisors*:** a chamada ao modelo é uma dependência externa como qualquer outra — com *timeout*, *retry*, *circuit breaker* e *fallback* (módulo 9.2).
   - **Saída estruturada:** mapeie a resposta do modelo para `record`s (DTOs! módulo 4.5) **validados** — nunca confie em texto livre.
-  - **RAG:** ingestão (*chunking* + *embeddings*) → *vector store* (ex.: PostgreSQL + pgvector) → recuperação → resposta com **fontes**; avalie a qualidade da recuperação, não só a da resposta.
+  - **RAG, Embeddings e Busca Semântica em profundidade:** entenda **quando usar RAG** vs *prompt stuffing* vs *fine-tuning*. Fluxo completo: **ingestão** (*chunking* semântico/por tamanho com *overlap* + *embeddings* vetoriais) → armazenamento em **bancos vetoriais** (ex.: PostgreSQL + **pgvector**, Qdrant) → **busca por similaridade** (distância de cosseno/L2) e **aumento de contexto**. Estratégias para melhorar a qualidade das respostas: filtros por metadados, *hybrid search* (BM25 lexical + vetorial), *reranking* e citação obrigatória de **fontes**; avalie a qualidade da recuperação, não só a da resposta.
   - **Produção:** custo e latência (limites de tokens, cache), **observabilidade** (traces e métricas por chamada) e **avaliação contínua (*evals*)**.
   - **Segurança:** *prompt injection*, vazamento de dados/PII para provedores, **autorização nas *tools*** (o modelo **não** é um principal confiável: aplique as mesmas regras de acesso do usuário) e validação de saída.
 - **Exercícios:**
   - **Fácil:** Crie um endpoint que classifica transações (`LEGITIMA`/`SUSPEITA`) com saída estruturada em `record` validado, com *timeout* e *fallback* determinístico.
-  - **Intermediário:** Implemente um RAG sobre a documentação interna (ADRs/runbooks) com pgvector, devolvendo respostas com **citação das fontes** e um conjunto de *evals* automatizados (perguntas e respostas esperadas).
+  - **Intermediário:** Implemente um RAG sobre a documentação interna (ADRs/runbooks) com pgvector experimentando estratégias de *chunking* e filtros de metadados, devolvendo respostas com **citação das fontes** e um conjunto de *evals* automatizados (perguntas e respostas esperadas).
   - **Difícil:** Exponha capacidades do domínio como um **servidor MCP** (`@McpTool`) com autenticação/autorização, limites e auditoria; teste cenários de *prompt injection* e abuso de ferramenta.
 
 ### 13.2 Engenharia Assistida por IA: Specs, Guardrails e Revisão Crítica
@@ -770,6 +872,60 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
   - **Fácil:** Peça a um assistente que implemente um caso de uso a partir de uma *spec* e de testes escritos por você; registre onde ele errou (API inexistente, versão errada, caso de borda).
   - **Intermediário:** Rode **mutation testing** e ArchUnit sobre código gerado por IA e corrija as lacunas que os *guardrails* revelarem.
   - **Difícil:** Conduza uma refatoração/migração (ex.: módulo 5.3) com um agente de IA sob *guardrails* e produza um relatório do que foi aceito, rejeitado e por quê, com métricas (testes, mutação, defeitos achados na revisão).
+
+### 13.3 LangChain4j, Agentes Inteligentes, MCP Distribuído e Produção em IA
+- **Explicação Detalhada:**  
+  Além do Spring AI, o **LangChain4j** é amplamente adotado no ecossistema Java (tanto em Spring Boot quanto em Quarkus via `quarkus-langchain4j`) para construir fluxos de IA idiomáticos por interfaces declarativas.
+  - **LangChain4j na prática:** **`AiServices`** (proxies declarativos sobre interfaces Java com `@SystemMessage`/`@UserMessage`), **`ChatMemory`** (janelas de memória e persistência em banco/Redis), **`@Tool`** para estender o modelo, e pipelines RAG integrados. Compare quando escolher Spring AI vs LangChain4j.
+  - **Agents e aplicações inteligentes:** como agentes utilizam LLMs em ciclos iterativos de **raciocínio e ação (ReAct / *planning*)** para tomar decisões e executar tarefas; **Tools** como extensão controlada das capacidades do agente; **memória, contexto e gerenciamento de estado** (curto prazo por sessão vs longo prazo persistido); e **orquestração de fluxos de múltiplos passos** (limites de iterações, *human-in-the-loop* para ações financeiras críticas).
+  - **MCP (Model Context Protocol) em arquiteturas empresariais distribuídas:** além de expor ferramentas (servidor MCP, 13.1), domine o papel do **MCP Client** padronizando o desacoplamento entre aplicações de IA e serviços corporativos, permitindo que agentes consumam capacidades remotas distribuídas via transportes padronizados (`stdio` local vs HTTP/Streamable HTTP remoto).
+  - **Segurança, resiliência e produção em sistemas não determinísticos:** *guardrails* de entrada e saída (validação determinística, detecção de *prompt injection* e bloqueio de PII); **cache semântico / prompt cache** (reduzindo custo e latência no Redis/pgvector), *retries*, *timeouts*, *circuit breakers* e fallbacks; **observabilidade específica para IA** (tracing distribuído OpenTelemetry por passo do agente, contagem de tokens de entrada/saída, custo estimado e taxas de recusa/erro).
+- **Exercícios:**
+  - **Fácil:** Crie um assistente corporativo com **LangChain4j (`AiServices`)** integrado a Spring Boot ou Quarkus usando `ChatMemory` persistida e saída estruturada validada.
+  - **Intermediário:** Construa um **Agente multi-passo** com `@Tool`s de domínio (ex.: consultar saldo, verificar limite, simular câmbio) com **limite máximo de passos**, confirmação humana (*human-in-the-loop*) antes de qualquer ação de escrita e *guardrails* de entrada/saída.
+  - **Difícil:** Conecte um agente Java (**MCP Client**) a dois servidores **MCP** remotos/distribuídos (um de consultas de domínio e outro de documentação), aplique **cache semântico** + *timeouts/retries* + tracing OpenTelemetry registrando tokens, latência por tool e mitigação de *prompt injection*.
+
+---
+
+# Fase 14: Carreira Sênior, Mercado, Portfólio e Entrevistas Técnicas
+
+> **Objetivo:** Transformar sua competência técnica em **posicionamento de mercado, aprovação em entrevistas rigorosas e evolução sustentável de carreira** (de Pleno/Sênior até Tech Lead, Staff, Principal ou Software Manager).
+
+### 14.1 Posicionamento no Mercado, LinkedIn, GitHub e Progressão de Carreira
+- **Explicação Detalhada:**  
+  - **LinkedIn para desenvolvedores:** estruturar um perfil que atraia recrutadores; uso estratégico de palavras-chave (Java 25, Spring Boot, Microsserviços, Kafka, Cloud, Arquitetura, Financeiro); otimização de **headline**, seção **Sobre** orientada a problemas resolvidos e experiências focadas em **impacto mensurável** (não lista de tarefas).
+  - **Social Selling e autoridade profissional:** como funciona e como elevar o **Social Selling Index (SSI)**; presença técnica consistente (compartilhar aprendizados reais, ADRs resumidos, benchmarks, análises técnicas) para ser encontrado por empresas e *tech recruiters*.
+  - **Networking estratégico:** conexão com recrutadores, *engineering managers* e líderes técnicos; abordagens autênticas que geram relacionamento sem parecer *spam*; uso da rede para acessar vagas ocultas e indicações.
+  - **Marca pessoal e posicionamento:** transformar experiência técnica em percepção de autoridade; comunicar especialização (ex.: Java Backend + Sistemas Financeiros / Alta Concorrência) e diferenciais claros.
+  - **GitHub e portfólio técnico:** estruturar um portfólio profissional como **prova de capacidade** (poucos repositórios excelentes valem mais que 30 projetos inacabados): README claro, diagramas C4/Mermaid, ADRs explicando decisões técnicas, testes automatizados e CI verde.
+  - **O que o mercado espera em cada nível:**
+    - **Junior, Pleno e Senior Developer:** autonomia crescente, qualidade de entrega, domínio de trade-offs, testes, produção e mentoria.
+    - **Tech Lead, Staff Engineer e Principal Engineer:** impacto transversal entre múltiplos times, visão arquitetural de longo prazo, resolução de ambiguidades organizacionais e influência técnica sem autoridade hierárquica.
+    - **Software Manager:** transição para gestão de pessoas, entrega do time, contratação, *1:1s*, carreira e alinhamento com negócio.
+- **Exercícios:**
+  - **Fácil:** Reescreva seu perfil do LinkedIn (*headline*, *Sobre* e últimas 2 experiências) aplicando palavras-chave estratégicas e métricas/impacto de engenharia, e meça seu **SSI** atual definindo um plano de 4 semanas.
+  - **Intermediário:** Audite e organize um repositório principal de portfólio no **GitHub** (ex.: Projeto 0 ou módulo avançado) adicionando README profissional, diagrama C4 em Mermaid, ao menos 2 ADRs e pipeline CI verde.
+  - **Difícil:** Mapeie sua matriz de competências atual frente às expectativas do nível **Senior** e **Staff/Tech Lead**, identifique 3 lacunas técnicas ou de comunicação e monte um plano concreto com evidências verificáveis (projetos, artigos técnicos ou contribuições).
+
+### 14.2 Entrevistas de RH, Live Coding em Java e Defesa de Arquitetura
+- **Explicação Detalhada:**  
+  - **Entrevistas de RH e comportamentais:** estruturar respostas reais com a **metodologia STAR** (*Situation, Task, Action, Result*), **storytelling** claro de experiências profissionais, demonstrar confiança e alinhamento cultural, e estratégias honestas e maduras para responder sobre **pontos fracos** e falhas em produção (foco em aprendizado e mitigação).
+  - **Entrevistas técnicas em Java (*Live Coding*):** preparação estruturada (estruturas de dados, complexidade Big-O, concorrência, APIs Java), resolução de problemas em tempo real, **pensar em voz alta** (*clarificar requisitos e casos de borda → propor abordagem → validar complexidade → codificar limpo → testar bordas*), e simulações cronometradas com foco em Java.
+  - **Arquitetura e decisões técnicas em entrevistas (*System Design* & *Deep Dive*):** como explicar escolhas de arquitetura de projetos passados, justificar padrões, frameworks e bancos utilizados, e comunicar **trade-offs e alternativas descartadas** com clareza sob questionamento do entrevistador.
+- **Exercícios:**
+  - **Fácil:** Escreva e ensaie 5 histórias reais suas no formato **STAR** cobrindo: conflito técnico, bug crítico em produção, decisão arquitetural difícil, prazo apertado e maior erro/ponto de melhoria.
+  - **Intermediário:** Realize 3 sessões cronometradas (35–45 min cada) de **live coding em Java** (sem IA completando código), gravando ou anotando seu raciocínio em voz alta antes de codificar e analisando casos de borda e complexidade.
+  - **Difícil:** Conduza uma **simulação completa de entrevista de Arquitetura / System Design** (45 min) defendendo o Capstone ou um dos casos do módulo 12.3 para um mentor/par crítico, respondendo a objeções de escala, falha, consistência e custo.
+
+### 14.3 Proposta de Valor, Negociação Salarial e Diferenciação como Candidato
+- **Explicação Detalhada:**  
+  - **Expectativa salarial e proposta de valor:** como fazer pesquisa de mercado realista (faixas CLT/PJ/remoto internacional), como responder à pergunta de **pretensão salarial** sem se queimar cedo nem ancorar abaixo, e como comunicar seu retorno de valor para a empresa.
+  - **Negociação salarial:** preparar-se antes da *offer*, avaliar pacote total (salário fixo, bônus/PLR, equity, benefícios, flexibilidade, modelo de contratação), dominar **timing e posicionamento** durante a negociação, e estratégias baseadas em evidências de impacto para **pedir aumento ou renegociar um contrato atual**.
+  - **Diferenciação como candidato:** destacar-se além das habilidades técnicas de sintaxe — comunicação executiva e técnica, *ownership*, mentalidade de produto/negócio (especialmente no setor financeiro), demonstração tangível de resultados e postura de senioridade desde o primeiro contato.
+- **Exercícios:**
+  - **Fácil:** Faça uma pesquisa estruturada de faixas salariais para seu nível-alvo (nacional e/ou internacional) e redija sua **proposta de valor em 90 segundos** (*elevator pitch*) conectando sua bagagem anterior (PHP/Laravel) à especialização em Java 25 e domínio financeiro.
+  - **Intermediário:** Elabore um roteiro de respostas para 3 cenários de negociação: (a) pergunta precoce de pretensão salarial na triagem, (b) contraproposta após receber uma *offer* abaixo da faixa-alvo e (c) solicitação estruturada de promoção/aumento no trabalho atual com base em entregas mensuráveis.
+  - **Difícil:** Monte seu **Dossiê de Entrevista Sênior** completo (CV enxuto de 1–2 páginas, LinkedIn alinhado, 5 casos STAR, 2 estudos de caso de arquitetura prontos para quadro branco e matriz de negociação com piso, alvo e pacote total) e realize um *mock interview* integral ponta a ponta.
 
 ---
 
@@ -794,25 +950,28 @@ Você pode seguir para a Fase 1 quando, **sem consultar**, conseguir:
 | :--- | :--- | :--- | :--- |
 | **Fase 0: Lógica e Sintaxe Básica de Java (+ Projeto 0)** | ⚪ Pendente | ⚪ Não iniciada | |
 | **Fase 1: JVM 25, Memória, JEPs 25 & Diagnóstico** | ⚪ Pendente | ⚪ Não iniciada | |
-| **Fase 2: POO, Generics, Gatherers & Exceções/Tempo** | ⚪ Pendente | ⚪ Não iniciada | |
-| **Fase 3: Virtual Threads & Scoped Values** | ⚪ Pendente | ⚪ Não iniciada | |
-| **Fase 4: Build, SOLID, Patterns, DDD & DTOs** | ⚪ Pendente | ⚪ Não iniciada | |
-| **Fase 5: Spring Framework 7.1, Boot 4.2.0, JSpecify & Migração** | ⚪ Pendente | ⚪ Não iniciada | |
-| **Fase 6: JPA/Hibernate 7, SQL, Locks & Flyway** | ⚪ Pendente | ⚪ Não iniciada | |
-| **Fase 7: APIs REST, RestClient, RFC 9457 & Security 7** | ⚪ Pendente | ⚪ Não iniciada | |
-| **Fase 8: Testcontainers, Modulith, ArchUnit & Estratégia de Testes** | ⚪ Pendente | ⚪ Não iniciada | |
-| **Fase 9: Kafka, Outbox, Sagas/CQRS & Redis** | ⚪ Pendente | ⚪ Não iniciada | |
+| **Fase 2: POO, Generics, Gatherers, Exceções/Tempo, Reflection, Regex & Networking** | ⚪ Pendente | ⚪ Não iniciada | |
+| **Fase 3: Threads, Synchronizers, Virtual Threads, Scoped Values, Executors & CompletableFuture** | ⚪ Pendente | ⚪ Não iniciada | |
+| **Fase 4: Build (Maven/Gradle), IDEs, SOLID, Patterns, DDD & DTOs** | ⚪ Pendente | ⚪ Não iniciada | |
+| **Fase 5: Spring 7.1, Boot 4.2.0, WebFlux, Quarkus, JSpecify & Migração** | ⚪ Pendente | ⚪ Não iniciada | |
+| **Fase 6: Modelagem, JPA/Hibernate 7, Jakarta Data, SQL, Flyway/Liquibase & NoSQL** | ⚪ Pendente | ⚪ Não iniciada | |
+| **Fase 7: APIs REST, RestClient, gRPC, RFC 9457 & Security 7** | ⚪ Pendente | ⚪ Não iniciada | |
+| **Fase 8: Testcontainers (Spring/Quarkus), Modulith, ArchUnit, Sonar & Estratégia de Testes** | ⚪ Pendente | ⚪ Não iniciada | |
+| **Fase 9: Kafka, RabbitMQ, Outbox, Sagas/CQRS/Event Sourcing & Redis** | ⚪ Pendente | ⚪ Não iniciada | |
 | **Fase 10: OpenTelemetry, SLOs & JFR Java 25** | ⚪ Pendente | ⚪ Não iniciada | |
-| **Fase 11: Docker, Kubernetes & CI/CD** | ⚪ Pendente | ⚪ Não iniciada | |
-| **Fase 12: System Design & Prática de Sênior** | ⚪ Pendente | ⚪ Não iniciada | |
-| **Fase 13: Spring AI, MCP & Engenharia Assistida por IA** | ⚪ Pendente | ⚪ Não iniciada | |
+| **Fase 11: Docker, Podman, Kubernetes, CI/CD (Actions/Jenkins) & AWS** | ⚪ Pendente | ⚪ Não iniciada | |
+| **Fase 12: System Design, Estudos de Caso & Prática de Sênior** | ⚪ Pendente | ⚪ Não iniciada | |
+| **Fase 13: Spring AI, LangChain4j, RAG, Agents, MCP & Engenharia Assistida por IA** | ⚪ Pendente | ⚪ Não iniciada | |
+| **Fase 14: Carreira Sênior, Mercado, Portfólio & Entrevistas** | ⚪ Pendente | ⚪ Não iniciada | |
 | **🏆 Capstone Final Java 25** | ⚪ Pendente | ⚪ Não iniciada | |
 
 ---
 
-# 📎 Trilha Complementar (arquivo separado): COBOL, Mainframe & Modernização
+# 📎 Trilhas Complementares (arquivos separados)
 
-A trilha de **COBOL/Mainframe** foi auditada e agora vive em um arquivo próprio: `Trilha_COBOL_Mainframe_Modernizacao_Java_25_REVISADA.md`.
+- **COBOL, Mainframe & Modernização:** [`Trilha_COBOL_Mainframe_Java_25_Spring_Boot_4_2_0_Final_2026.md`](Trilha_COBOL_Mainframe_Java_25_Spring_Boot_4_2_0_Final_2026.md)
+- **Front-End com React & Angular integrados ao Backend Java:** [`Trilha_FrontEnd_React_Angular_Java_Integracao_2026.md`](Trilha_FrontEnd_React_Angular_Java_Integracao_2026.md)
+- **Ementa de referência (Pós Engenharia de Software com Java + IA):** [`Engenheiro_java_IA.md`](Engenheiro_java_IA.md)
 
 
 ---
