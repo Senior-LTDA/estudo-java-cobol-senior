@@ -12,24 +12,32 @@ O objetivo não é apenas concluir exercícios ou produzir código com ajuda de 
 
 ## O que será estudado
 
-### Java — Fases 0 a 13
+### Java — Fases 0 a 14
 
 - **Fase 0 — Fundamentos de Java:** lógica, sintaxe, estruturas de dados, POO básica e hábitos de engenharia.
-- **Fase 1 — JVM e Java 25:** memória, garbage collection, diagnóstico e performance.
-- **Fase 2 — Java em profundidade:** POO avançada, generics, collections, programação funcional, exceções e `java.time`.
-- **Fase 3 — Concorrência:** Java Memory Model, Virtual Threads, Scoped Values e Structured Concurrency.
-- **Fase 4 — Engenharia de software:** Maven, Gradle, modularidade, SOLID, padrões de projeto, DDD, arquitetura e DTOs.
-- **Fase 5 — Spring:** Spring Framework 7.1, Spring Boot 4.2.0 e migração.
-- **Fase 6 — Persistência:** JDBC, JPA/Hibernate, SQL, transações e isolamento.
-- **Fase 7 — APIs e segurança:** REST, clientes resilientes e Spring Security.
-- **Fase 8 — Testes:** testes automatizados, integração, arquitetura e estratégia de testes.
-- **Fase 9 — Sistemas distribuídos:** Kafka, Outbox, Sagas, CQRS, Redis e resiliência.
+- **Fase 1 — JVM e Java 25:** evolução da plataforma, memória, garbage collection, diagnóstico e performance.
+- **Fase 2 — Java em profundidade:** POO avançada, generics, collections, programação funcional, exceções, `java.time`, reflection, regex, networking e serialização.
+- **Fase 3 — Concorrência:** threads, synchronizers, Java Memory Model, Virtual Threads, Scoped Values, Structured Concurrency, Executors, Fork/Join e `CompletableFuture`.
+- **Fase 4 — Engenharia de software:** Maven, Gradle, IDEs, modularidade, SOLID, padrões de projeto, DDD, arquitetura e DTOs.
+- **Fase 5 — Spring & Quarkus:** Spring Framework 7.1, Spring Boot 4.2.0, WebFlux (reativo), Quarkus (Panache/GraalVM) e migração.
+- **Fase 6 — Persistência:** modelagem relacional, JDBC, JPA/Hibernate, Jakarta Data, SQL, Flyway/Liquibase, transações, isolamento e NoSQL (Redis, MongoDB, Cassandra, Neo4j).
+- **Fase 7 — APIs e segurança:** REST, gRPC, clientes resilientes e Spring Security.
+- **Fase 8 — Testes:** testes automatizados, integração (Spring & Quarkus), arquitetura, Sonar e estratégia de testes.
+- **Fase 9 — Sistemas distribuídos:** Kafka, RabbitMQ, Outbox, Sagas, CQRS, Event Sourcing, Redis e resiliência.
 - **Fase 10 — Operação:** observabilidade, OpenTelemetry, SLOs e performance da JVM.
-- **Fase 11 — Plataforma:** Docker, Kubernetes, CI/CD e cloud.
-- **Fase 12 — Arquitetura:** System Design, arquitetura de soluções e prática de sênior.
-- **Fase 13 — IA no backend:** Spring AI, RAG, MCP e engenharia assistida por IA.
+- **Fase 11 — Plataforma:** Docker, Podman, Kubernetes, CI/CD (GitHub Actions/Jenkins) e AWS (S3, Lambda, DynamoDB).
+- **Fase 12 — Arquitetura:** System Design, arquitetura de soluções, estudos de caso e prática de sênior.
+- **Fase 13 — IA no backend:** Spring AI, LangChain4j, RAG, Agents, MCP e engenharia assistida por IA.
+- **Fase 14 — Carreira e mercado:** LinkedIn, Social Selling, portfólio GitHub, níveis de engenharia e entrevistas técnicas/salariais.
 
 O capstone Java projeta um motor corporativo de liquidação financeira distribuída. Veja os requisitos completos no documento oficial da trilha.
+
+### Front-End (trilha separada — React & Angular) — Fases F0, R1–R5, A1–A3 e Q1
+
+- **Base Web & Estilização (`F0`):** HTML5 semântico, WCAG, JavaScript ES2025+, CSS3 (Flexbox/Grid), SASS/SCSS, Tailwind CSS e TypeScript.
+- **Parte I — React (`R1–R5`):** React 19 + Compiler, formulários (RHF + Zod), Fetch/Axios, Streaming SSE, React/TanStack Router, Context/Redux/Zustand/TanStack Query, Design Systems (`shadcn/ui` + Storybook), Vite/Vitest e Next.js (App Router, SSR, RSC e BFF).
+- **Parte II — Angular (`A1–A3`):** Angular 20/21+ (Zoneless, Standalone, `@defer`, Signals), Router, Typed Reactive/Signal Forms, RxJS, `httpResource`, `HttpClient`, `NgRx SignalStore`, Material/ARIA/Storybook, Vitest e SSR.
+- **Parte III — Qualidade, Performance & Segurança (`Q1`):** Core Web Vitals (LCP, INP, CLS), OAuth2 PKCE vs BFF, XSS/CSRF/CSP, WCAG (`axe-core`) e testes E2E com Playwright.
 
 ### COBOL/Mainframe — Fases 0 a 11
 
@@ -172,8 +180,67 @@ O reset altera apenas o registro de progresso local. Ele não apaga os materiais
 ## Materiais oficiais
 
 - [Trilha Java 25 e Spring Boot 4.2.0](materiais/Trilha_Java_25_Spring_Boot_4_2_0_Final_2026.md)
+- [Trilha Front-End (React, Angular e integração Java)](materiais/Trilha_FrontEnd_React_Angular_Java_Integracao_2026.md)
 - [Trilha COBOL, Mainframe e integração com Java](materiais/Trilha_COBOL_Mainframe_Java_25_Spring_Boot_4_2_0_Final_2026.md)
 - [Setup do ambiente de estudos](materiais/Setup_Ambiente_Estudos_Java25_SpringBoot42_COBOL_LinuxMint_2026.md)
+- [Ementa de referência (Engenheiro Java + IA)](materiais/Engenheiro_java_IA.md)
+
+## Documentação Oficial e Referências de Aprendizagem
+
+Consultar a documentação primária antes de copiar trechos de terceiros é um dos hábitos que mais diferenciam engenheiros autônomos. Sempre que tiver dúvida sobre um método, comportamento da linguagem, configuração de framework ou regra de protocolo, vá direto às fontes oficiais abaixo:
+
+### Java, JVM & Ferramentas de Build
+- **Portal de aprendizagem oficial Java (`dev.java`):** [https://dev.java/learn/](https://dev.java/learn/) — guias modernos, progressivos e atualizados pela equipe do Java.
+- **Java Playground (`dev.java`):** [https://dev.java/playground/](https://dev.java/playground/) — sandbox online oficial para testar trechos curtos de código Java no navegador (complementa o `jshell` local).
+- **Documentação e Javadoc do Java 25:** [https://docs.oracle.com/en/java/javase/25/](https://docs.oracle.com/en/java/javase/25/) — referência oficial da plataforma e especificação das APIs (`java.base`, `BigDecimal`, `String`, `Collections`, `java.time`, etc.).
+- **The Java Tutorials (Oracle):** [https://docs.oracle.com/javase/tutorial/](https://docs.oracle.com/javase/tutorial/) — tutoriais clássicos da linguagem e APIs base (ótimo para fundamentos; confira sempre se há recursos mais novos no Java 25 pelo `dev.java/learn/`).
+- **Especificações da Linguagem e da JVM (JLS & JVMS):** [https://docs.oracle.com/javase/specs/](https://docs.oracle.com/javase/specs/) — a "fonte da verdade" formal sobre regras de compilação, tipos, execução e bytecode.
+- **Índice de JEPs (OpenJDK):** [https://openjdk.org/jeps/0](https://openjdk.org/jeps/0) — propostas oficiais que explicam a motivação, o design e os limites de cada recurso novo do Java.
+- **Apache Maven Guides:** [https://maven.apache.org/guides/](https://maven.apache.org/guides/) — ciclo de vida, dependências, plugins e estrutura padrão de projetos.
+- **Gradle Documentation:** [https://docs.gradle.org/](https://docs.gradle.org/) — manual de referência, Kotlin DSL, cache e builds multi-módulo.
+
+### Back-End Java, IA, Dados & Infraestrutura
+- **Spring Documentation Hub:** [https://docs.spring.io/](https://docs.spring.io/) — central oficial de referência do Spring Framework, Spring Boot, Spring Security, Spring Data e Spring Modulith.
+- **Spring Boot:** [https://spring.io/projects/spring-boot](https://spring.io/projects/spring-boot) — guias, notas de versão e propriedades de configuração.
+- **Spring AI:** [https://spring.io/projects/spring-ai](https://spring.io/projects/spring-ai) — integração de LLMs, RAG, Tool Calling e MCP no ecossistema Spring.
+- **LangChain4j:** [https://docs.langchain4j.dev/](https://docs.langchain4j.dev/) — documentação oficial de `AiServices`, memória, RAG e agentes em Java.
+- **Quarkus Guides:** [https://quarkus.io/guides/](https://quarkus.io/guides/) — guias práticos por tecnologia (REST, Panache, Security/JWT, GraalVM native e Kubernetes).
+- **JUnit:** [https://junit.org/](https://junit.org/) — guia do usuário de testes unitários e parametrizados em Java.
+- **PostgreSQL Documentation:** [https://www.postgresql.org/docs/](https://www.postgresql.org/docs/) — SQL, índices, `EXPLAIN`, MVCC e níveis de isolamento transacional.
+- **Apache Kafka Documentation:** [https://kafka.apache.org/documentation/](https://kafka.apache.org/documentation/) — tópicos, partições, grupos de consumidores, entrega e configuração.
+- **Docker Docs:** [https://docs.docker.com/](https://docs.docker.com/) — Dockerfile, multi-stage builds, redes, volumes e Compose.
+- **Kubernetes Docs:** [https://kubernetes.io/docs/](https://kubernetes.io/docs/) — conceitos, Pods, Deployments, Services, probes e `kubectl`.
+
+### Front-End (Web, React, Angular & Qualidade)
+- **MDN Web Docs:** [https://developer.mozilla.org/](https://developer.mozilla.org/) — principal referência da Web para HTML5, CSS3, JavaScript moderno, DOM, `fetch`, CORS, cookies e acessibilidade.
+- **TypeScript Handbook:** [https://www.typescriptlang.org/docs/](https://www.typescriptlang.org/docs/) — manual oficial do sistema de tipos, narrowing, generics e `tsconfig`.
+- **React Docs:** [https://react.dev/](https://react.dev/) — documentação oficial moderna (componentes, estado, hooks, React 19 e regras de renderização).
+- **Next.js Docs:** [https://nextjs.org/docs](https://nextjs.org/docs) — App Router, Server/Client Components, Server Actions e caching.
+- **Angular Docs:** [https://angular.dev/](https://angular.dev/) — documentação oficial moderna (Standalone Components, Signals, `@defer`, `httpResource`, SSR e testes).
+- **Tailwind CSS Docs:** [https://tailwindcss.com/docs](https://tailwindcss.com/docs) — utilitários, responsividade, tokens e configuração.
+- **Playwright Docs:** [https://playwright.dev/](https://playwright.dev/) — guia oficial de testes E2E, seletores acessíveis e automação de navegador.
+
+### Como ler e pesquisar direto na documentação (hábito de desenvolvedor sênior)
+
+1. **Escolha a fonte certa para o tipo de dúvida:**
+   - **Quer entender o conceito e ver exemplos guiados?** Comece pelos guias (*dev.java/learn*, *Spring Guides*, *Quarkus Guides*, *react.dev*, *angular.dev*, *MDN*).
+   - **Precisa saber exatamente o que um método recebe, retorna ou lança?** Abra o **Javadoc** da classe (ou use o atalho da sua IDE, como `Ctrl+Q` no IntelliJ / hover no VS Code). Leia sempre os blocos *Parameters*, *Returns* e *Throws* — nunca adivinhe pelo nome do método.
+   - **Está diante de um comportamento sutil da linguagem ou da JVM?** Consulte a **JLS / JVMS** (`docs.oracle.com/javase/specs/`) ou a **JEP** correspondente (`openjdk.org/jeps/0`).
+   - **Quer tirar a prova em 10 segundos?** Teste em 3 linhas no `jshell` ou no [dev.java/playground/](https://dev.java/playground/).
+
+2. **Confira a versão antes de ler:**
+   - Metade da confusão ao pesquisar vem de ler documentação antiga (ex.: Java 8 vs Java 25, Spring Boot 3.x vs 4.2, Angular clássico vs Angular 20/21+, React 18 vs 19). Sempre olhe o seletor de versão no topo da página.
+
+3. **Não leia documentação técnica como romance (leia em camadas):**
+   - No **Javadoc** de uma classe (ex.: `BigDecimal` ou `String`): leia primeiro a **descrição inicial da classe** (onde ficam os avisos críticos, como imutabilidade ou uso de `compareTo` vs `equals`), depois vá direto ao **Method Summary** e use `Ctrl+F` pelo termo que procura.
+   - Em **Reference Docs** (Spring, PostgreSQL, Kubernetes): use o índice lateral e busque pelo nome exato da anotação, propriedade ou código de erro.
+
+4. **Formule buscas precisas:**
+   - Combine **tecnologia + versão + símbolo técnico exato** (ex.: `java 25 BigDecimal setScale javadoc`, `spring boot 4.2 ProblemDetail RestClient`, `site:developer.mozilla.org fetch AbortController`).
+   - Quando receber uma exceção, pesquise o **nome exato da exceção + parte chave da mensagem** (removendo dados pessoais ou específicos do seu ambiente).
+
+5. **Valide sua leitura com prática ativa (ler → testar → explicar):**
+   - Ao ler uma regra (ex.: *"String é imutável"* ou *"fetch não rejeita Promise em HTTP 404"*), crie um mini-teste para observar o comportamento acontecer de verdade. Só então incorpore ao código do projeto.
 
 ## Segurança e uso responsável
 
