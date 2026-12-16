@@ -3,7 +3,7 @@
 ## Fase atual
 
 - **Fase:** 0 — Lógica de Programação e Sintaxe Básica de Java
-- **Assunto atual:** `text blocks` (`"""`) — módulo 0.2
+- **Assunto atual:** Métodos da classe `Math` (`abs`, `pow`, `sqrt`, `max`, `min`, `round`, `floorMod`) — módulo 0.2
 - **Metodologia:** exercícios práticos implementados diretamente em Java 25; pseudocódigo e fluxogramas são recursos opcionais. Aulas e quizzes seguem `progresso/PROTOCOLO_AULA_E_QUIZ.md`: primeiro ensinar e exemplificar, depois avaliar apenas o que já foi apresentado. Não cobrar explicação de conteúdo não ensinado. Ao concluir uma fase inteira pelos critérios oficiais e evidências do aluno, registrar a aprovação e criar um novo chat para a próxima fase no projeto Codex **Estudos Java + Cobol**; nunca abrir chat por subfase.
 - **Conferência da trilha:** no início de cada módulo, reler a seção correspondente em `materiais/Trilha_Java_25_Spring_Boot_4_2_0_Final_2026.md`, decompor os conteúdos e exercícios previstos em uma checklist de acompanhamento e só avançar após cobrir os itens da sequência. Não omitir conteúdos do documento.
 - **Organização dos exercícios:** antes de cada exercício prático, indicar o caminho exato da pasta e do arquivo que o aluno deve criar para depois enviar/revisar; não criar nem editar arquivos de código do aluno.
@@ -40,6 +40,7 @@
 - **Revisão 0.2 — `split()`:** separou um registro em quatro campos e uma data em três; compilou e executou. Explicou que `split()` devolve `String[]`, que a vírgula não é metacaractere do padrão e que o ponto precisa ser escapado para ser literal. Previu corretamente os valores dos índices 0 a 3 do registro.
 - **Revisão 0.2 — `strip()`:** aplicou `strip()` a um nome com espaços no início, no fim e entre palavras; compilou e executou, observando que os espaços externos foram removidos, os internos permaneceram e o valor original não mudou.
 - **Revisão 0.2 — `equals()`:** implementou a comparação de `String` normalizada com `toUpperCase().strip()` usando `==` e `equals()`, além da comparação sensível a maiúsculas/minúsculas com `"pix".equals("PIX")`. Compilado com `javac --release 25` e executado obtendo `false`, `true`, `false`. Explicou que `==` compara a referência do objeto enquanto `equals()` compara o conteúdo textual, e que maiúsculas/minúsculas importam na comparação.
+- **Revisão 0.2 — *text blocks* (`"""`):** implementou um JSON de transação e um cabeçalho de 3 linhas usando *text blocks*, validando a contagem de linhas com `split("\n").length` (saída `3`) após compilar com `javac --release 25` e executar com `java`. Explicou o erro de compilação ao escrever texto na linha de abertura, que o *text block* continua sendo uma `String` comum, o efeito da quebra de linha ao fechar `"""` na linha seguinte e a preservação de espaços extras após a coluna do `"""` de fechamento.
 
 ## Dificuldades e revisões
 
@@ -51,14 +52,14 @@
 ## Auditoria da trilha oficial — conteúdos ainda sem evidência de ensino/demonstração
 
 - **0.1:** algoritmo e entrada/processamento/saída, erros em nível conceitual, `javac` e `java` foram abordados. Ainda precisam ser ensinados/verificados `jshell`, `java Ola.java` (source launcher), sintaxe compacta Java 25/JEP 512 (`void main`, `IO.println/readln`), componentes da forma clássica (`public`, `class`, `static`, `void`, `String[] args`), entrada com `Scanner`/`IO.readln`, formatação (`printf`/`String.format` e `Locale`) e exercícios com entrada e reprodução prática das categorias de erro. Pseudocódigo/fluxograma permanece opcional por decisão do aluno.
-- **0.2:** variáveis, `var`, `final`, convenções de nomes, catálogo de primitivos, overflow de `int`, divisão inteira, `%`, divisão envolvendo `double`, narrowing/cast, widening, centavos inteiros, atribuição (`=`, `+=`, `++`), operadores relacionais, operadores lógicos/curto-circuito, ternário, precedência/parênteses, `length()`, `charAt()`, `substring()`, `toUpperCase()`, `contains()`, `split()`, `strip()` e `equals()` foram praticados. Ainda faltam *text blocks* (`"""`), métodos de `Math`, leitura/formatação de entrada aplicada e exercícios completos de calculadora/conversão/troco da trilha.
+- **0.2:** variáveis, `var`, `final`, convenções de nomes, catálogo de primitivos, overflow de `int`, divisão inteira, `%`, divisão envolvendo `double`, narrowing/cast, widening, centavos inteiros, atribuição (`=`, `+=`, `++`), operadores relacionais, operadores lógicos/curto-circuito, ternário, precedência/parênteses, `length()`, `charAt()`, `substring()`, `toUpperCase()`, `contains()`, `split()`, `strip()`, `equals()` e *text blocks* (`"""`) foram praticados. Ainda faltam métodos de `Math`, leitura/formatação de entrada aplicada e exercícios completos de calculadora/conversão/troco da trilha.
 - **0.3:** `if`/`else`, laços, contadores, acumuladores e condição de parada foram praticados. Ainda faltam `switch` clássico e expressão, `do-while`, `break`, `continue`, flag, sentinela, busca linear, laços aninhados, erros clássicos de limite e algoritmos/exercícios previstos (FizzBuzz/tabuada, primos, MDC, CPF e adivinhação), sem evidência de conclusão.
 - **0.4:** métodos, escopo, argumentos/retorno, sobrecarga, recursão, lambdas, interfaces funcionais, referências a métodos e varargs foram praticados. Ainda falta ensinar passagem por valor para primitivos e referências de objetos/arrays, e demonstrar uma função manual `verificar(esperado, obtido)`; vários exercícios intermediários/difíceis oficiais ainda não foram feitos. O `assert` básico foi executado com `-ea`.
 - **0.5:** arrays básicos e `String`/`StringBuilder` foram praticados, mas fora de ordem. Ainda faltam `Arrays.toString`, `sort`, `fill`, `copyOf`, `equals`, matrizes `int[][]`, e concluir/aprofundar a sequência oficial de coleções: `List`, `Set`, `Map`, generics/wrappers, percorrer e ordenar (`list.sort`/`Collections.sort`). O tópico de listas foi apenas apresentado, sem exercício do aluno.
 
 ## Próximo objetivo
 
-- Estudar *text blocks* (`"""`) na seção 0.2, seguindo a ordem oficial e sem avançar sem demonstração do aluno.
+- Estudar os métodos da classe `Math` (`abs`, `pow`, `sqrt`, `max`, `min`, `round`, `floorMod`) na seção 0.2, seguindo a ordem oficial e sem avançar sem demonstração do aluno.
 
 ## Status
 
